@@ -1,5 +1,21 @@
 [
       {
+    "nome": "Titanic (1997)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/iKeGoTzLXp2Q2x5aCHQnxMhEWdO.jpg",
+    "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "sinopse": "Um artista pobre e uma jovem rica se conhecem e se apaixonam na fatídica jornada do Titanic, em 1912. Embora esteja noiva do arrogante herdeiro de uma siderúrgica, a jovem desafia sua família e amigos em busca do verdadeiro amor.",
+    "ano": 1997,
+    "iframe": "https://warezcdn.sbs/filme/597"
+  },
+      {
+    "nome": "A Entidade (2012)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
+    "fundo": "https://www.themoviedb.org/t/p/w600_and_h900_face/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
+    "sinopse": "Ellison (Ethan Hawke) é um escritor de romances policias que acaba de se mudar com a família. No sótão da nova casa ele descobre antigos rolos de filme, que trazem imagens de pessoas sendo mortas. Intrigado com o que elas representam e com um estranho símbolo presente nas imagens, ele e sua família logo passam a correr sério risco de morte.",
+    "ano": 2012,
+    "iframe": "https://warezcdn.sbs/filme/82507"
+  },
+      {
     "nome": "Naruto (2002)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",

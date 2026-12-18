@@ -1,5 +1,33 @@
 [
     {
+    "nome": "Bob Esponja (1999)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/yXrtQINkVRyNmfUQFyVG2LuoTqm.jpg",
+    "sinopse": "Uma esponja-do-mar chamada Bob Esponja Calça Quadrada mora com seu caracol de estimação na Fenda do Biquíni, no fundo do oceano. Bob trabalha no Siri Cascudo e, nas horas vagas, vive arrumando confusões com seu melhor amigo, a estrela-do-mar Patrick.",
+    "ano": 1989,
+    "iframe": "https://warezcdn.sbs/anime/456"
+  },
+     {
+    "nome": "Os Simpsons (1989)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg",
+    "sinopse": "Uma animação sobre uma típica família dos Estados Unidos. Homer é o pai de família nada saudável ou inteligente, que adora beber cerveja. Marge é a esposa e mãe de família dedicada. Bart é o filho de 10 anos, que não leva a escola a sério e tem orgulho disso. Lisa é a garota de 8 anos, um gênio não apreciado. E Maggie é a bebê que não larga a chupeta.",
+    "ano": 1989,
+    "iframe": "https://warezcdn.sbs/anime/456"
+  },
+    {
+    "nome": "Rauls (2026)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "sinopse": "Cansado do perrengue e afundado em dívidas familiares, Gabriel é tentado pelo estilo de vida dos Rauls, uma galera jovem que comete crimes digitais.",
+    "ano": 2026,
+    "iframe": "https://warezcdn.sbs/serie/336108"
+  },
+    {
+    "nome": "Cangaço Novo (2023)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/wEmtgTyNTjLonxxazdruwcdoxiy.jpg",
+    "sinopse": "Descontente com a vida e precisando de dinheiro para cuidar do seu pai adotivo doente, Ubaldo, um bancário sem memória da sua infância, recebe uma herança que mudará sua vida. Em Cratará, no meio do sertão cearense, ele se tornará o líder de uma perigosa gangue de assaltantes de banco, cumprindo o destino e o legado do seu pai biológico, um mítico cangaceiro.",
+    "ano": 2023,
+    "iframe": "https://warezcdn.sbs/serie/137883"
+  },
+    {
     "nome": "A Freira (2018)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/8RkHWJFDuzm0mrsJUxTbPTnsPe7.jpg",
     "sinopse": "Presa em um convento na Romênia, uma freira comete suicídio. Para investigar o caso, o Vaticano envia um padre assombrado e uma noviça prestes a se tornar freira. Arriscando suas vidas, a fé e até suas almas, os dois descobrem um segredo profano e se confrontam com uma força do mal que toma a forma de uma freira demoníaca e transforma o convento em um campo de batalha.",
@@ -60,20 +88,20 @@
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
     "sinopse": "Com entrevistas de Suzane von Richthofen, condenada pelo assassinato dos pais, este documentário analisa um dos casos policiais de maior repercussão no Brasil.",
     "ano": 2026,
-    "iframe": "https://vidlink.pro/movie/1664682"
+    "iframe": "https://warezcdn.sbs/filme/1664682"
   },
   {
     "nome": "Carandiru (2003)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/19U9HKcApn3tAZrMM8MKgoy0ERu.jpg",
     "sinopse": "Um médico se oferece para realizar um trabalho de prevenção a AIDS no maior presídio da América Latina, o Carandiru. Lá ele convive com a realidade dos cárceres, que inclui violência, superlotação das celas e instalações precárias. Porém, apesar de todos os problemas, o médico logo percebe que os prisioneiros não são figuras demoníacas, existindo dentro da prisão solidariedade, organização e uma grande vontade de viver.",
     "ano": 2003,
-    "iframe": "https://vidlink.pro/movie/8440"
+    "iframe": "https://warezcdn.sbs/filme/8440"
   },
   {
     "nome": "Elize: Sombras de uma Mulher (2026)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/612ZyfilK8CVEEFphgPb3GOw0NF.jpg",
     "sinopse": "Nesta adaptação de um crime chocante, uma mulher descobre as traições do marido e vê seu conto de fadas se transformar em um jogo violento.",
     "ano": 2026,
-    "iframe": "https://vidlink.pro/movie/1487861"
+    "iframe": "https://warezcdn.sbs/filme/1487861"
   }
 ]

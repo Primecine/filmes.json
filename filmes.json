@@ -1,5 +1,19 @@
 [
    {
+    "nome": "Breaking Bad (2008)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg",
+    "sinopse": "Ao saber que tem câncer, um professor passa a fabricar metanfetamina pelo futuro da família, mudando o destino de todos.",
+    "ano": 2008,
+    "iframe": "https://warezcdn.sbs/serie/1396"
+  },
+    {
+    "nome": "A Odisseia (2026)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
+    "sinopse": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.",
+    "ano": 2026,
+    "iframe": "https://warezcdn.sbs/filme/1368337"
+  },
+   {
     "nome": "O Rei do Gado (1996)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/gnRalif7ym8ovyDMr3glYVEq1tk.jpg",
     "sinopse": "A trama conta a saga de Bruno Mezenga e Luana Berdinazi, descendentes de duas famílias de imigrantes italianos rivais. Ao se envolverem, os dois redimem o ódio entre suas famílias.",

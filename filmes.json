@@ -1,242 +1,272 @@
 [
-      {
+  {
     "nome": "Nosso Lar 2: Os Mensageiros (2024)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/6cP2MENe3zOj77ndC5TvoLq8MtU.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/njKgU5bXFrTHvf5UuPqN4jsyA2a.jpg",
     "sinopse": "Cinco espíritos de Nosso Lar vêm à Terra em missão de resgate de projetos de vidas que correm perigo. Médico cuja história foi base do primeiro filme, André Luiz junta-se ao grupo liderado pelo mentor Aniceto.",
     "ano": 2024,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/1004284"
   },
-       {
+  {
     "nome": "Nosso Lar (2010)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/4XeiiBxzXuT46deN8QmJaekHwqj.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cmRirdFMcrwMqH1h51rwYCp7waH.jpg",
     "sinopse": "Baseado em livro de Chico Xavier, a jornada espiritual conta a história de um médico, André Luiz, que passa por um despertar depois de sua morte. André Luiz teria se comunicado com Chico Xavier, contando sua história de dor e sofrimento em uma espécie de purgatório.",
     "ano": 2010,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/52333"
   },
-      {
+  {
     "nome": "O Mentalista (2008)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/bJ0SNoD0DchXo5nH3N81ABIe3H.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
     "sinopse": "Patrick Jane é famoso por sua habilidade de alta percepção de tudo que está ao seu redor. Ele já quase foi uma celebridade, alegando ser médium vidente, mas agora admite que fingia ter poderes paranormais. Com sua grande habilidade de observação, Patrick trabalha como consultor independente para as autoridades da Califórnia, resolvendo um número considerável de crimes complicados.",
     "ano": 2008,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/5920"
   },
-      {
+  {
     "nome": "Interestelar (2014)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/tR1XVa5bxgdh2bRw2u0DzrgkO2l.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
     "sinopse": "As reservas naturais da Terra estão chegando ao fim e um grupo de astronautas recebe a missão de verificar possíveis planetas para receberem a população mundial, possibilitando a continuação da espécie. Cooper é chamado para liderar o grupo e aceita a missão sabendo que pode nunca mais ver os filhos. Ao lado de Brand, Jenkins e Doyle, ele seguirá em busca de um novo lar.",
     "ano": 2014,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/157336"
   },
-       {
+  {
     "nome": "Corra! (2017)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/7XygOiL1LoaLfAbKayGSY5BJQDl.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
     "sinopse": "Agora que Chris e sua namorada, Rose, chegaram à fase de conhecer os pais no namoro, ela o convida para um fim de semana no interior com Missy e Dean. A princípio, Chris acha que o comportamento excessivamente agradável dos dois como tentativas nervosas de lidar com o relacionamento inter-racial da filha, mas, conforme o fim de semana avança, uma série de descobertas cada vez mais perturbadoras o levam a uma verdade que ele jamais poderia ter imaginado.",
     "ano": 2017,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/419430"
   },
-      {
+  {
     "nome": "Chiquititas (2013)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/aWvjgcYHTZ3VrzZzuFTagVj3IJB.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/9uqg7thDyaJMzeLjnY0gG0MVok4.jpg",
     "sinopse": "Fundado por um empresário com motivos misteriosos, o orfanato Raio de Luz é a casa de Mili e várias outras crianças que enfrentam juntas os desafios da vida.",
     "ano": 2013,
+    "categoria": "novela",
     "iframe": "https://warezcdn.sbs/serie/58566"
   },
-       {
+  {
     "nome": "Carrossel: O Filme (2015)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/bypWv54DqMnA7HOjfTVvqESZIi4.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/1BQ7oXmxA7Zmef3ChZPXEwWhnNG.jpg",
     "sinopse": "A turma de Carrossel está de férias da Escola Mundial e os amigos se reúnem no acampamento Panapaná, onde embarcam em novas aventuras. Juntos, eles viverão dias incríveis, participando de brincadeiras organizadas pelo senhor Campos, um velhinho muito simpático, que faz de tudo para que as crianças se divirtam ao máximo. Enquanto as crianças se divertem, Gonzáles, funcionário de uma incorporadora, aparece no acampamento com a missão de comprar o terreno para transformá-lo em uma fábrica poluidora. O vilão procura sabotar o Panapaná para obrigar o senhor Campos a fechá-lo, mas a esperta turma da Escola Mundial se une para atrapalhar seus planos e manter o acampamento em funcionamento.",
     "ano": 2015,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/307226"
   },
-      {
+  {
     "nome": "Carrossel (2012)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/A1LKJad8NhssAcj4aFSWbLQfnCL.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/n6H6NqizCFqAMT4RNHeUpwBTZAD.jpg",
     "sinopse": "Helena chega à Escola Mundial para assumir o cargo de professora efetiva e é a primeira e única a conquistar todas as crianças do terceiro ano, que são de diferentes crenças e classes sociais.",
     "ano": 2012,
+    "categoria": "novela",
     "iframe": "https://warezcdn.sbs/serie/46150"
   },
-      {
+  {
     "nome": "Titanic (1997)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/iKeGoTzLXp2Q2x5aCHQnxMhEWdO.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
     "sinopse": "Um artista pobre e uma jovem rica se conhecem e se apaixonam na fatídica jornada do Titanic, em 1912. Embora esteja noiva do arrogante herdeiro de uma siderúrgica, a jovem desafia sua família e amigos em busca do verdadeiro amor.",
     "ano": 1997,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/597"
   },
-      {
+  {
     "nome": "A Entidade (2012)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
     "fundo": "https://www.themoviedb.org/t/p/w600_and_h900_face/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
     "sinopse": "Ellison (Ethan Hawke) é um escritor de romances policias que acaba de se mudar com a família. No sótão da nova casa ele descobre antigos rolos de filme, que trazem imagens de pessoas sendo mortas. Intrigado com o que elas representam e com um estranho símbolo presente nas imagens, ele e sua família logo passam a correr sério risco de morte.",
     "ano": 2012,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/82507"
   },
-      {
+  {
     "nome": "Naruto (2002)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
     "sinopse": "Momentos antes do nascimento de Naruto Uzumaki, um enorme demônio conhecido como o Kyuubi, a Raposa de Nove Caudas, atacou o vilarejo da folha oculta Konoha, causando destruição. Para pôr fim à devastação de Kyuubi, o líder da aldeia, o quarto Hokage, sacrificou sua vida e selou o monstruoso animal dentro do recém-nascido Naruto. Agora, Naruto é um ninja hiperativo e cabeça dura que ainda vivem em Konoha. Evitado pelos demais habitantes por causa da Kyuubi dentro dele, Naruto se esforça para encontrar seu lugar na aldeia, enquanto o seu ardente desejo de se tornar o Hokage de Konoha o leva a conhecer alguns grandes novos amigos, e também alguns inimigos mortais.",
     "ano": 2002,
+    "categoria": "anime",
     "iframe": "https://warezcdn.sbs/anime/46260"
   },
-       {
+  {
     "nome": "ONE PIECE: A Série (2023)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/aesLt9fsKSA6KCgGxA60VVxjtLk.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/qD211Hb5XwFxrszzBBe5EUYJerh.jpg",
     "sinopse": "O jovem pirata Monkey D. Luffy veste o chapéu de palha e, com sua tripulação atrapalhada, zarpa em uma jornada épica nesta adaptação em live-action do popular mangá.",
     "ano": 2023,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/111110"
   },
-      {
+  {
     "nome": "One Piece (1999)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
     "sinopse": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!. Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
     "ano": 1999,
+    "categoria": "anime",
     "iframe": "https://warezcdn.sbs/anime/37854"
   },
-      {
+  {
     "nome": "Felicidade (1991)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/i8gju3ejk7lMpPicRRvcu4VSnl8.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/kzradXPAfISuL6WxTrq4LZuJW72.jpg",
     "sinopse": "Helena e Álvaro se apaixonam, mas ela se casa com outro. Anos depois, os dois se reencontram e Helena engravida, mas mantém segredo porque agora é Álvaro quem está comprometido.",
     "ano": 1991,
+    "categoria": "novela",
     "iframe": "https://warezcdn.sbs/serie/88070"
   },
-      {
+  {
     "nome": "Vingadores: Doutor Destino (2026)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
     "ano": 2026,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/1003596"
   },
-      {
+  {
     "nome": "Ai que Vida! (2008)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/iYSF0r3D7hEhUa0QGWhfuhM2MJG.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/A9uRlSGD43qp8TqcIvxLNkFMcxY.jpg",
     "sinopse": "Em meados dos anos de 1990, a fictícia cidade de Poço Fundo, no interior do nordeste, está vivendo um verdadeiro caos em sua administração pública. O prefeito Zé Leitão (vivido pelo ator Feliciano Popô) é um corrupto de mão cheia, capaz de tudo pelo dinheiro, e o egoísmo é a sua principal característica.",
     "ano": 2008,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/62895"
   },
-     {
+  {
     "nome": "Dark (2017)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
     "sinopse": "Quatro famílias iniciam uma desesperada busca por respostas quando uma criança desaparece e um complexo mistério envolvendo três gerações começa a se revelar.",
     "ano": 2017,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/70523"
   },
-    {
+  {
     "nome": "Bob Esponja (1999)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/yXrtQINkVRyNmfUQFyVG2LuoTqm.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
     "sinopse": "Uma esponja-do-mar chamada Bob Esponja Calça Quadrada mora com seu caracol de estimação na Fenda do Biquíni, no fundo do oceano. Bob trabalha no Siri Cascudo e, nas horas vagas, vive arrumando confusões com seu melhor amigo, a estrela-do-mar Patrick.",
     "ano": 1999,
+    "categoria": "anime",
     "iframe": "https://warezcdn.sbs/anime/456"
   },
-     {
+  {
     "nome": "Os Simpsons (1989)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
     "sinopse": "Uma animação sobre uma típica família dos Estados Unidos. Homer é o pai de família nada saudável ou inteligente, que adora beber cerveja. Marge é a esposa e mãe de família dedicada. Bart é o filho de 10 anos, que não leva a escola a sério e tem orgulho disso. Lisa é a garota de 8 anos, um gênio não apreciado. E Maggie é a bebê que não larga a chupeta.",
     "ano": 1989,
+    "categoria": "anime",
     "iframe": "https://warezcdn.sbs/anime/456"
   },
-    {
+  {
     "nome": "Rauls (2026)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
     "sinopse": "Cansado do perrengue e afundado em dívidas familiares, Gabriel é tentado pelo estilo de vida dos Rauls, uma galera jovem que comete crimes digitais.",
     "ano": 2026,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/336108"
   },
-    {
+  {
     "nome": "Cangaço Novo (2023)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/wEmtgTyNTjLonxxazdruwcdoxiy.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/mqCjXPT60Yt4cskzy3oQyZjLKHe.jpg",
     "sinopse": "Descontente com a vida e precisando de dinheiro para cuidar do seu pai adotivo doente, Ubaldo, um bancário sem memória da sua infância, recebe uma herança que mudará sua vida. Em Cratará, no meio do sertão cearense, ele se tornará o líder de uma perigosa gangue de assaltantes de banco, cumprindo o destino e o legado do seu pai biológico, um mítico cangaceiro.",
     "ano": 2023,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/137883"
   },
-    {
+  {
     "nome": "A Freira (2018)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/8RkHWJFDuzm0mrsJUxTbPTnsPe7.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
     "sinopse": "Presa em um convento na Romênia, uma freira comete suicídio. Para investigar o caso, o Vaticano envia um padre assombrado e uma noviça prestes a se tornar freira. Arriscando suas vidas, a fé e até suas almas, os dois descobrem um segredo profano e se confrontam com uma força do mal que toma a forma de uma freira demoníaca e transforma o convento em um campo de batalha.",
     "ano": 2018,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/439079"
   },
-   {
+  {
     "nome": "Annabelle 3: De Volta para Casa (2019)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/tKgOSGe3f8qG5EqG0I82NHJmCRS.jpg",
     "sinopse": "Determinados a impedir que Annabelle cause ainda mais estragos, os demonologistas Ed e Lorraine Warren levam a boneca possuída até a sala de artefatos em sua casa, colocando-a em segurança em um vidro sagrado e recorrendo à santa bênção de um padre. Mas, uma noite profana de terror os aguarda, pois Annabelle desperta os espíritos malignos da sala, que agora almejam um novo alvo: a filha de 10 anos do casal Warren, Judy, e seus amigos.",
     "ano": 2019,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/521029"
   },
-   {
+  {
     "nome": "Annabelle 2: A Criação do Mal (2017)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/AtlcH0f8mEQGKVIBSgV4GgkTZMr.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/sxNGD6Wxp7qNUjKN5jLeZk4ORAy.jpg",
     "sinopse": "Muitos anos após a morte de sua filha, um fabricante de bonecas e sua esposa recebem em sua casa uma freira e seis meninas vindas de um orfanato fechado. O que parecia ser a resposta para suas preces irá se tornar uma maldição conforme as convidadas se tornam alvo da criação possuída, Annabelle.",
     "ano": 2017,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/396422"
   },
-   {
+  {
     "nome": "Annabelle (2014)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/jnvQCi7cO3f5oAceTrodDjVvQmB.jpg",
     "fundo": "https://www.themoviedb.org/t/p/w600_and_h900_face/jnvQCi7cO3f5oAceTrodDjVvQmB.jpg",
     "sinopse": "Um casal se prepara para a chegada de sua primeira filha e compra para ela uma boneca. Quando sua casa é invadida por membros de uma seita, o casal é violentamente atacado e a boneca, Annabelle, se torna recipiente de uma entidade do mal.",
     "ano": 2014,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/250546"
   },
-   {
+  {
     "nome": "The Walking Dead (2010)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9lb02gTh4LLB17yAEXFd4C3R4JP.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
     "sinopse": "Nos Estados Unidos pós-apocalíptico, um pequeno grupo de sobreviventes segue viajando à procura de uma nova casa longe dos mortos-vivos. O desespero por segurança e suprimentos os coloca constantemente à beira da sanidade.",
     "ano": 2010,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/1402"
   },
-   {
+  {
     "nome": "Breaking Bad (2008)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
     "sinopse": "Ao saber que tem câncer, um professor passa a fabricar metanfetamina pelo futuro da família, mudando o destino de todos.",
     "ano": 2008,
+    "categoria": "série",
     "iframe": "https://warezcdn.sbs/serie/1396"
   },
-    {
+  {
     "nome": "A Odisseia (2026)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
     "sinopse": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.",
     "ano": 2026,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/1368337"
   },
-   {
+  {
     "nome": "O Rei do Gado (1996)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/gnRalif7ym8ovyDMr3glYVEq1tk.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/xrJR8Yvw4l6004spZo5MBW17Q2W.jpg",
     "sinopse": "A trama conta a saga de Bruno Mezenga e Luana Berdinazi, descendentes de duas famílias de imigrantes italianos rivais. Ao se envolverem, os dois redimem o ódio entre suas famílias.",
     "ano": 1996,
+    "categoria": "novela",
     "iframe": "https://warezcdn.sbs/serie/41731"
   },
-   {
+  {
     "nome": "Suzane von Richthofen: O Que o Tempo Não Apaga (2026)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/4gPxmumqXNcNXTLxbGqqPWR3aCC.jpg",
     "sinopse": "Com entrevistas de Suzane von Richthofen, condenada pelo assassinato dos pais, este documentário analisa um dos casos policiais de maior repercussão no Brasil.",
     "ano": 2026,
+    "categoria": "documentário",
     "iframe": "https://warezcdn.sbs/filme/1664682"
   },
   {
@@ -245,6 +275,7 @@
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/rhrBU761a5B4w7hhpA9og3fNBCH.jpg",
     "sinopse": "Um médico se oferece para realizar um trabalho de prevenção a AIDS no maior presídio da América Latina, o Carandiru. Lá ele convive com a realidade dos cárceres, que inclui violência, superlotação das celas e instalações precárias. Porém, apesar de todos os problemas, o médico logo percebe que os prisioneiros não são figuras demoníacas, existindo dentro da prisão solidariedade, organização e uma grande vontade de viver.",
     "ano": 2003,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/8440"
   },
   {
@@ -253,6 +284,7 @@
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/z8mTDyKdAWjKsD0vwa7e9LTSY1j.jpg",
     "sinopse": "Nesta adaptação de um crime chocante, uma mulher descobre as traições do marido e vê seu conto de fadas se transformar em um jogo violento.",
     "ano": 2026,
+    "categoria": "filme",
     "iframe": "https://warezcdn.sbs/filme/1487861"
   }
 ]

@@ -1,5 +1,32 @@
 [
   {
+    "nome": "Homem-Aranha: Um Novo Dia (2026)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+    "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "sinopse": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
+    "ano": 2026,
+    "categoria": "filme",
+    "iframe": "https://warezcdn.sbs/filme/969681"
+  },
+  {
+    "nome": "The Tudors (2007)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/529vu08J3b4wwzMxJbSzvtPi9kO.jpg",
+    "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cKsmzu5YpayNxc6Gs9KD8wyJV8M.jpg",
+    "sinopse": "Henrique VIII faz alianças importantes e desafia instituições para satisfazer seus interesses. Paixão, ambição e traição conduzem a vida do monarca na Inglaterra do século XVIII.",
+    "ano": 2007,
+    "categoria": "serie",
+    "iframe": "https://warezcdn.sbs/serie/2942"
+  },
+   {
+    "nome": "The Tudors (2007)",
+    "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/529vu08J3b4wwzMxJbSzvtPi9kO.jpg",
+    "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cKsmzu5YpayNxc6Gs9KD8wyJV8M.jpg",
+    "sinopse": "Henrique VIII faz alianças importantes e desafia instituições para satisfazer seus interesses. Paixão, ambição e traição conduzem a vida do monarca na Inglaterra do século XVIII.",
+    "ano": 2007,
+    "categoria": "serie",
+    "iframe": "https://warezcdn.sbs/serie/2942"
+  },
+  {
     "nome": "Nosso Lar 2: Os Mensageiros (2024)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/6cP2MENe3zOj77ndC5TvoLq8MtU.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/njKgU5bXFrTHvf5UuPqN4jsyA2a.jpg",

@@ -1,5 +1,77 @@
 [
   {
+  "nome": "O Exorcista",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/4ucLGcXVVSVnsV3kL4q6qO6yV1O.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/xbSv0KQk5B7JqL1b3s2d3f4g5h6i.jpg",
+  "sinopse": "Uma menina de 12 anos começa a apresentar um comportamento estranho e violento. Sua mãe, desesperada, procura a ajuda de dois padres católicos para realizar um exorcismo e salvar a filha de uma possessão demoníaca.",
+  "ano": 1973,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/9552"
+},
+{
+  "nome": "O Iluminado",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/b6ko0IKC8MdYBBPkkA1aBPLe2yz.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+  "sinopse": "Jack Torrance aceita o emprego de zelador de inverno no isolado Hotel Overlook. Junto com a esposa Wendy e o filho Danny, ele passa a viver isolado do mundo. Porém, o hotel esconde segredos sombrios que aos poucos enlouquecem Jack.",
+  "ano": 1980,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/694"
+},
+{
+  "nome": "Halloween",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/1nZf6cWnMDb4yeQnsyK5a4pY4kE.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/a2p9m8q5r6s7t8u9v0w1x2y3z4a.jpg",
+  "sinopse": "Quinze anos após assassinarm sua irmã no Halloween de 1963, Michael Myers escapa de um hospital psiquiátrico e retorna à pequena cidade de Haddonfield para matar novamente, sendo perseguido por seu psiquiatra, o Dr. Loomis.",
+  "ano": 1978,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/948"
+},
+{
+  "nome": "Psicose",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/yz0d3l5d5e5f5g5h5i5j5k5l5m5n.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/3x9s2d3f4g5h6i7j8k9l0m1n2o3.jpg",
+  "sinopse": "Marion Crane foge após roubar uma grande quantia de dinheiro e se hospeda em um motel isolado administrado pelo tímido Norman Bates e sua dominante mãe. O que parece um refúgio seguro se transforma em um pesadelo psicótico.",
+  "ano": 1960,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/539"
+},
+{
+  "nome": "A Hora do Pesadelo",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/nzSjTiecdosBfwMGAdpt9CxltCI.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/1a2b3c4d5e6f7g8h9i0j1k2l3m4.jpg",
+  "sinopse": "Adolescentes de uma pequena cidade começam a ser assassinados em seus sonhos por Freddy Krueger, um assassino queimado vivo anos atrás pelos pais das vítimas. Nancy Thompson tenta descobrir como combatê-lo no mundo dos sonhos.",
+  "ano": 1984,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/377"
+},
+{
+  "nome": "Alien - O Oitavo Passageiro",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/vfrQk5IPdyGg4J8VfLkwr3aZ5k.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+  "sinopse": "A tripulação da nave espacial Nostromo responde a um sinal de socorro e aterrissa em um planeta desconhecido. Lá, um organismo alienígena parasita se instala em um dos membros da equipe, dando origem a uma criatura mortal que começa a caçá-los um a um.",
+  "ano": 1979,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/348"
+},
+{
+  "nome": "Tubarão",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/s2xcqSFfT6F7ZXHxowjxfG0yisT.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/3ciUqv22bZp1UyTBvLSZRaopEE.jpg",
+  "sinopse": "Nas águas de uma praia lotada de turistas, um enorme tubarão branco começa a atacar banhistas. O chefe de polícia local, um oceanógrafo e um caçador de tubarões se unem para tentar capturar a fera antes que mais pessoas morram.",
+  "ano": 1975,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/578"
+},
+{
+  "nome": "O Massacre da Serra Elétrica",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/9aHGqW2YVw1nY7n3v4x5y6z7a8b.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/4c5d6e7f8g9h0i1j2k3l4m5n6o.jpg",
+  "sinopse": "Um grupo de jovens viajando pelo Texas para visitar o túmulo do avô acaba caindo nas mãos de uma família de canibais sádicos. Um deles, conhecido como Leatherface, usa uma serra elétrica e uma máscara feita de pele humana.",
+  "ano": 1974,
+  "categoria": "classicos de terror",
+  "iframe": "https://warezcdn.click/filme/30497"
+},
+  {
   "nome": "Homem de Ferro",
   "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/8EgxSaVRZwcm3pWChyW4j7yPplq.jpg",
   "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cyecB7godJ6kNHGONFjUyVN9OX5.jpg",

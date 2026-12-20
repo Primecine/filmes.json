@@ -1,5 +1,77 @@
 [
   {
+  "nome": "Homem de Ferro",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/8EgxSaVRZwcm3pWChyW4j7yPplq.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/cyecB7godJ6kNHGONFjUyVN9OX5.jpg",
+  "sinopse": "Tony Stark é um industrial bilionário e brilhante inventor. Ao ser sequestrado, é obrigado por terroristas a construir uma arma devastadora, mas, em vez disso, constrói uma armadura de alta tecnologia que permite sua fuga. A partir de então, ele passa a usá-la para combater o crime sob o alter-ego do Homem de Ferro.",
+  "ano": 2008,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/1726"
+},
+{
+  "nome": "Os Vingadores",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/hbn46fQaRmlpBUkjl7k9L1YwJ1X.jpg",
+  "sinopse": "Quando um inimigo inesperado surge e ameaça a segurança e a paz global, Nick Fury, diretor da agência internacional de manutenção da paz conhecida como S.H.I.E.L.D., se vê na necessidade de reunir uma equipe para puxar o mundo de volta da beira do desastre.",
+  "ano": 2012,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/24428"
+},
+{
+  "nome": "Pantera Negra",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+  "sinopse": "Após a morte de seu pai, o rei T'Chaka, o príncipe T'Challa retorna a Wakanda para a cerimônia de coroação. Logo ele descobre que está sendo desafiado por facções dentro de seu próprio país, além de ameaças externas. Usando os poderes reservados aos reis de Wakanda, T'Challa assume o manto de Pantera Negra para proteger sua nação.",
+  "ano": 2018,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/284054"
+},
+{
+  "nome": "Vingadores: Guerra Infinita",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+  "sinopse": "Os Vingadores e seus aliados continuam a proteger o mundo de ameaças grandes demais para qualquer herói sozinho. Uma nova perigo surge das sombras cósmicas: Thanos. Um déspota de infâmia intergaláctica cujo objetivo é coletar todas as seis Joias do Infinito e usá-las para impor sua vontade distorcida sobre toda a realidade.",
+  "ano": 2018,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/299536"
+},
+{
+  "nome": "Vingadores: Ultimato",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+  "sinopse": "Após os devastadores eventos de Vingadores: Guerra Infinita, o universo está em ruínas devido aos esforços do Titã Louco, Thanos. Com a ajuda de aliados remanescentes, os Vingadores devem se reunir mais uma vez para desfazer as ações de Thanos e restaurar a ordem no universo de uma vez por todas, não importando as consequências.",
+  "ano": 2019,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/299534"
+},
+{
+  "nome": "Homem-Aranha: Sem Volta Para Casa",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/iQFcwSGb0MCjRcAhBmOHbbn52gV.jpg",
+  "sinopse": "Peter Parker é desmascarado e não consegue mais separar sua vida normal dos grandes riscos de ser um super-herói. Quando ele pede ajuda ao Doutor Estranho, os riscos se tornam ainda mais perigosos, forçando-o a descobrir o que realmente significa ser o Homem-Aranha.",
+  "ano": 2021,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/634649"
+},
+{
+  "nome": "Guardiões da Galáxia",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/bHarw8xrmQeqf3t8HpuMYC4vM.jpg",
+  "sinopse": "Anos-luz da Terra, 26 anos depois de ter sido sequestrado, Peter Quill se torna o principal alvo de uma caçada após descobrir um orbe cobiçado por Ronan, o Acusador. Para escapar da morte, ele se junta a um grupo de desajustados: Gamora, Rocket, Groot e Drax.",
+  "ano": 2014,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/118340"
+},
+{
+  "nome": "Doutor Estranho",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/uGBVj3bEbCoZASMPZhTsHNk7rpB.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/5i6SjyDbDWqyun8klUuAxrigQ8j.jpg",
+  "sinopse": "Após um acidente de carro que destrói sua carreira, o arrogante neurocirurgião Stephen Strange busca cura e propósito em Kamar-Taj, onde aprende as artes místicas sob a tutoria do Ancião e descobre um mundo de magia e dimensões alternativas.",
+  "ano": 2016,
+  "categoria": "marvel",
+  "iframe": "https://warezcdn.click/filme/284052"
+}
+  {
     "nome": "Dragon Ball Z (1989)",
     "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/oQ5CnVj3TRifXl2bIOri6H6rfNe.jpg",
     "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",

@@ -1,5 +1,95 @@
 [
   {
+  "nome": "Se Beber, Não Case!",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uluhlXubGucLWn2STtRDY4u6Ykm.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7u3pxc0K1wx32IleAkLvXyMVe6T.jpg",
+  "sinopse": "Três amigos acordam em Las Vegas após uma despedida de solteiro sem lembrar de nada e descobrem que o noivo sumiu. Eles têm apenas algumas horas para encontrá-lo antes do casamento.",
+  "ano": 2009,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/18785"
+},
+{
+  "nome": "As Branquelas",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGBuiypVwYahONh0EtUafhHG2Tn.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/2nug8g2n2nug8g2n2nug8g2n2nu.jpg",
+  "sinopse": "Dois agentes do FBI que são irmãos se disfarçam de socialites brancas para proteger duas herdeiras após uma tentativa de sequestro.",
+  "ano": 2004,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/11635"
+},
+{
+  "nome": "Debi & Lóide",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LdpBZcqy6bU1Yw8xK6b6b6b6b6.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/4LdpBZcqy6bU1Yw8xK6b6b6b6b6.jpg",
+  "sinopse": "Dois amigos extremamente burros fazem uma viagem pelo país para devolver uma maleta esquecida, causando uma série de situações hilárias e desastrosas.",
+  "ano": 1994,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/8467"
+},
+{
+  "nome": "O Máscara",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zdt64lV8YVPP2k4h4g5h5g5h5g5.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zdt64lV8YVPP2k4h4g5h5g5h5g5.jpg",
+  "sinopse": "Um bancário tímido encontra uma máscara mágica que o transforma em um personagem carismático, corajoso e completamente fora de controle.",
+  "ano": 1994,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/854"
+},
+{
+  "nome": "Uma Babá Quase Perfeita",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LdpBZcqy6bU1Yw8xK6b6b6b6b6.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/4LdpBZcqy6bU1Yw8xK6b6b6b6b6.jpg",
+  "sinopse": "Um pai divorciado se disfarça de babá britânica para poder ficar perto dos filhos após a separação, criando situações engraçadas e emocionantes.",
+  "ano": 1993,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/788"
+},
+{
+  "nome": "Todo Mundo em Pânico",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AFmGwV6j6q5v6q5v6q5v6q5v6q.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3AFmGwV6j6q5v6q5v6q5v6q5v6q.jpg",
+  "sinopse": "Uma paródia hilária dos filmes de terror e suspense, onde um grupo de jovens precisa lidar com um assassino misterioso de forma completamente absurda.",
+  "ano": 2000,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/4247"
+},
+{
+  "nome": "Escola de Rock",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5t9qBTM8T7aftLgmLMntIRXUSWM.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5t9qBTM8T7aftLgmLMntIRXUSWM.jpg",
+  "sinopse": "Um guitarrista desempregado se passa por professor substituto e transforma uma turma de crianças em uma banda de rock para participar de uma batalha de bandas.",
+  "ano": 2003,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/9377"
+},
+{
+  "nome": "Click",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6b6b6b6b6b6b6b6b6b6b6b6b6b.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/6b6b6b6b6b6b6b6b6b6b6b6b6b.jpg",
+  "sinopse": "Um homem estressado encontra um controle remoto mágico que permite pular partes chatas da vida, mas logo descobre que as consequências podem ser devastadoras.",
+  "ano": 2006,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/9339"
+},
+{
+  "nome": "Ace Ventura: Um Detetive Diferente",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nug8g2n2nug8g2n2nug8g2n2nug.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/nug8g2n2nug8g2n2nug8g2n2nug.jpg",
+  "sinopse": "O excêntrico detetive de animais Ace Ventura é contratado para encontrar o mascote sequestrado de um time de futebol americano, usando métodos completamente malucos.",
+  "ano": 1994,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/9623"
+},
+{
+  "nome": "Gente Grande",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ucLGcXVVSVnsV3kL4q6qO6yV1O.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/4ucLGcXVVSVnsV3kL4q6qO6yV1O.jpg",
+  "sinopse": "Um grupo de amigos de infância se reúne décadas depois para um final de semana cheio de bagunça, competições e muita nostalgia.",
+  "ano": 2010,
+  "categoria": "comedia",
+  "iframe": "https://warezcdn.click/filme/38365"
+},
+  {
   "nome": "Duro de Matar",
   "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1E5baAaEse26fej7uHcjOgEE2t2.jpg",
   "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/dlb6XX5l1n6sjgHUkQqZ8p6R2q.jpg",

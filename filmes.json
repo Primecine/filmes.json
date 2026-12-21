@@ -1,5 +1,95 @@
 [
   {
+  "nome": "Duro de Matar",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1E5baAaEse26fej7uHcjOgEE2t2.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/dlb6XX5l1n6sjgHUkQqZ8p6R2q.jpg",
+  "sinopse": "O policial de Nova York John McClane vai a Los Angeles para se reconciliar com a esposa no Natal. Ao chegar no prédio onde ela trabalha, o local é invadido por terroristas. Sozinho e descalço, McClane precisa salvar os reféns e impedir os criminosos.",
+  "ano": 1988,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/562"
+},
+{
+  "nome": "Mad Max: Estrada da Fúria",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/phszHPFVhPHhMZgo0fPKUDZvMEQ.jpg",
+  "sinopse": "Em um mundo pós-apocalíptico, Max se une à guerreira Furiosa para escapar de um tirano e de seus seguidores em uma perseguição alucinante pelo deserto.",
+  "ano": 2015,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/76341"
+},
+{
+  "nome": "John Wick",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fZPSd91yT7j6M1QlgL4pr6fB5pB.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7IBpOrw0ATky6tl0rqHm6Tk872j.jpg",
+  "sinopse": "John Wick é um lendário assassino aposentado que volta à ativa em busca de vingança depois que um grupo de gângsteres mata seu cachorro e rouba seu carro.",
+  "ano": 2014,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/245891"
+},
+{
+  "nome": "Matrix",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/icmmSD4vTTDKHgJUZaEcXcA6zX.jpg",
+  "sinopse": "Um hacker descobre que a realidade em que vive é uma simulação controlada por máquinas. Ele se junta a um grupo de rebeldes para lutar pela liberdade da humanidade.",
+  "ano": 1999,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/603"
+},
+{
+  "nome": "O Exterminador do Futuro 2: O Julgamento Final",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5t9qBTM8T7aftLgmLMntIRXUSWM.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/xKb6mtdfI5Qsggc44Hr9CCUDvaj.jpg",
+  "sinopse": "Um Terminator reprogramado é enviado do futuro para proteger o jovem John Connor de um assassino cibernético mais avançado, o T-1000.",
+  "ano": 1991,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/280"
+},
+{
+  "nome": "Batman: O Cavaleiro das Trevas",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/hkBaDkMWbLaf8N1agWO90aXGMe.jpg",
+  "sinopse": "Batman enfrenta seu maior desafio quando o criminoso conhecido como Coringa desencadeia o caos em Gotham City, forçando o herói a questionar seus próprios limites.",
+  "ano": 2008,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/155"
+},
+{
+  "nome": "Gladiador",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/2lECqvtADKl1YfVhQb7p7y1G8.jpg",
+  "sinopse": "O general romano Maximus é traído e reduzido à escravidão. Ele se torna um gladiador e busca vingança contra o imperador corrupto que destruiu sua família.",
+  "ano": 2000,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/98"
+},
+{
+  "nome": "Missão Impossível - Efeito Fallout",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/6VmFqApQRyZZzmiGOQq2C92jyvH.jpg",
+  "sinopse": "Ethan Hunt e sua equipe precisam recuperar plutônio roubado enquanto lidam com um novo inimigo e velhas ameaças que colocam o mundo em risco.",
+  "ano": 2018,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/353081"
+},
+{
+  "nome": "Top Gun: Maverick",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/62HCnUTziyWcpDaBO2i1DX17ljH.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/odJ4hx6g6G8bW0UGm4MdtAH0z7.jpg",
+  "sinopse": "Depois de mais de 30 anos de serviço, Pete “Maverick” Mitchell está de volta como instrutor de pilotos de elite, enfrentando um passado que o assombra e uma missão impossível.",
+  "ano": 2022,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/361743"
+},
+{
+  "nome": "John Wick 4: Baba Yaga",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vZloFAK7NmvMGKE7Os1NRVE6Fep.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/h8gHn0OzBoaefsYseUByqsmEDMY.jpg",
+  "sinopse": "John Wick descobre um caminho para derrotar a Alta Cúpula, mas antes precisa enfrentar um novo inimigo com poderosas alianças ao redor do mundo.",
+  "ano": 2023,
+  "categoria": "ação",
+  "iframe": "https://warezcdn.click/filme/603692"
+},
+  {
   "nome": "Todo Mundo Odeia o Chris (2005)",
   "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/j7KcbOjhNIWOQqHGtL0P90nlfHB.jpg",
   "fundo": "https://media.themoviedb.org/t/p/w220_and_h330_face/j7KcbOjhNIWOQqHGtL0P90nlfHB.jpg",

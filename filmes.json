@@ -1,4 +1,121 @@
 [
+{
+  "nome": "Stranger Things",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+  "sinopse": "Quando um menino desaparece, uma pequena cidade descobre um mistério envolvendo experimentos secretos, forças sobrenaturais aterrorizantes e uma menina estranha.",
+  "ano": 2016,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/66732"
+},
+{
+  "nome": "Game of Thrones",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/u3bZgnGQ9T01sWNhyveQz0wL0Jo.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/2OMB0ynKTtb04tkBX0pxTvMdfcX.jpg",
+  "sinopse": "Nove famílias nobres lutam pelo controle das terras míticas de Westeros, enquanto um antigo inimigo retorna depois de ficar adormecido por milênios.",
+  "ano": 2011,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/1399"
+},
+{
+  "nome": "The Boys",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/stTEycfG9928HYGEISBFaG1ngjM.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/mGVrXeEJyWYdnJzDp9xyhPf2YIU.jpg",
+  "sinopse": "Um grupo de vigilantes conhecido como The Boys tenta derrubar super-heróis corruptos que abusam de seus poderes em uma sociedade obcecada por celebridades.",
+  "ano": 2019,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/76479"
+},
+{
+  "nome": "La Casa de Papel",
+  "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/k8ytNZ32uf4JtrtpfIw54MD0oZX.jpg",
+  "fundo": "https://media.themoviedb.org/t/p/w533_and_h300_face/xGexTKCJDkl12dTW4YCBDXWb1AD.jpg",
+  "sinopse": "Um misterioso homem conhecido como O Professor recruta um grupo de oito ladrões para realizar o maior assalto da história: roubar a Casa da Moeda da Espanha.",
+  "ano": 2017,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/71446"
+},
+{
+  "nome": "The Witcher",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jBJWaqoSCiARWjaVjkZ5q6a8f0.jpg",
+  "sinopse": "Geralt de Rívia, um caçador de monstros mutante, luta para encontrar seu lugar em um mundo onde as pessoas são muitas vezes mais perversas do que as bestas.",
+  "ano": 2019,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/71912"
+},
+{
+  "nome": "The Mandalorian",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9ijMGlU1Vd0ZmRRzuEJy0D7G3eT.jpg",
+  "sinopse": "As aventuras de um pistoleiro solitário nos confins da galáxia, longe da autoridade da Nova República, no período após a queda do Império.",
+  "ano": 2019,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/82856"
+},
+{
+  "nome": "Wednesday",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9PFonBhy4cQy7Jz20NXMXdv4uRk.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
+  "sinopse": "Wednesday Addams é enviada para a Nevermore Academy, onde tenta dominar suas habilidades psíquicas, impedir uma monstruosa onda de assassinatos e resolver o mistério sobrenatural que envolveu seus pais.",
+  "ano": 2022,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/119051"
+},
+{
+  "nome": "Round 6",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDlEmu3EZ0Pgg93K2SVNLGj5SRA.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/gwj4R8Uy1GwejKqParVR71j3.png",
+  "sinopse": "Centenas de jogadores falidos aceitam um convite estranho para competir em jogos infantis. Dentro, um prêmio tentador os aguarda... com riscos mortais.",
+  "ano": 2021,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/93405"
+},
+{
+  "nome": "The Last of Us",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uKvVjHNqB5VmOrdxqAt2F9Fjqg8.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg",
+  "sinopse": "Vinte anos após um surto que transformou a maioria da população em criaturas canibais, um sobrevivente endurecido é contratado para contrabandear uma garota de 14 anos para fora de uma zona de quarentena.",
+  "ano": 2023,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/100088"
+},
+{
+  "nome": "Peaky Blinders",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vUUqzWa2LnHIVqnaKVlHPTEGg9d.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wiE9dovZp7vo1S8kCi7KxtwzNIj.jpg",
+  "sinopse": "Uma gangue de gângsteres de Birmingham liderada por Tommy Shelby busca expandir seu império após a Primeira Guerra Mundial, enfrentando rivais, políticos e o próprio governo.",
+  "ano": 2013,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/60574"
+},
+{
+  "nome": "Better Call Saul",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fC2HDm5T0pXR6yq1Y0aJ0Z1Z1Z1.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fC2HDm5T0pXR6yq1Y0aJ0Z1Z1Z1.jpg",
+  "sinopse": "A transformação de Jimmy McGill, um advogado trapaceiro, no criminalmente astuto Saul Goodman, seis anos antes de Breaking Bad.",
+  "ano": 2015,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/60059"
+},
+{
+  "nome": "Loki",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEl5YrbWoxvrcVce0NSgoioyV6.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/x2IqsMdxxTFD2HLqA2kY2Yd0Z1.jpg",
+  "sinopse": "O Deus da Trapaça sobe a bordo da Autoridade de Variância Temporal após roubar o Tesseract durante os eventos de Vingadores: Ultimato, e é forçado a ajudar a consertar a linha do tempo.",
+  "ano": 2021,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/84958"
+},
+{
+  "nome": "Arcane",
+  "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fqldf2t8zt4zuLU0R1k5vhFQK1.jpg",
+  "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qH1kNk7xW6Yq1Y0aJ0Z1Z1Z1Z1.jpg",
+  "sinopse": "Em meio à discórdia crescente entre as cidades gêmeas de Piltover e Zaun, duas irmãs lutam em lados opostos de uma guerra entre tecnologias mágicas e convicções incompatíveis.",
+  "ano": 2021,
+  "categoria": "serie",
+  "iframe": "https://warezcdn.click/filme/94605"
+},
   {
   "nome": "Se Beber, Não Case!",
   "foto": "https://www.themoviedb.org/t/p/w600_and_h900_face/m0tQyMdp3fy5ooUOQkJMd1fQKBJ.jpg",

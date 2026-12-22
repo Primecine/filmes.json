@@ -1,4 +1,1804 @@
 [
+  {
+    "nome": "Vingadores: Doutor Destino",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1003596"
+  },
+  {
+    "nome": "Duna: Parte Três",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "sinopse": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1170608"
+  },
+  {
+    "nome": "Homem-Aranha: Um Novo Dia",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "sinopse": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/969681"
+  },
+  {
+    "nome": "Recep İvedik 8 - Bölüm 1: Veresiye",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1584720"
+  },
+  {
+    "nome": "Em Nome de Outro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "sinopse": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1623160"
+  },
+  {
+    "nome": "Ray Gunn",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "sinopse": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/940009"
+  },
+  {
+    "nome": "A Odisseia",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "sinopse": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1368337"
+  },
+  {
+    "nome": "Duna: Parte Dois",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "sinopse": "A jornada de Paul Atreides continua. Ele está determinado a buscar vingança contra aqueles que destruíram sua família e seu lar. Com a ajuda de Chani e dos Fremen, ele embarca em uma jornada espiritual, mística e marcial. Se torna Muad'Dib, o líder messiânico dos Fremen, enquanto luta para evitar um futuro sombrio que ele testemunhou em visões. No entanto, suas ações inadvertidamente desencadeiam uma Guerra Santa em seu nome, que se espalha pelo universo conhecido. Enquanto enfrenta escolhas difíceis entre o amor por Chani e o destino de seu povo, Paul precisa usar suas habilidades e conhecimentos para evitar o terrível futuro que previu.",
+    "ano": "2024",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/693134"
+  },
+  {
+    "nome": "Jogos Vorazes: Amanhecer na Colheita",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "sinopse": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1300968"
+  },
+  {
+    "nome": "Esqueceram de Mim",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeaRJ5a4SxFJSo4AHOLKpr3PEyi.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "sinopse": "Uma família de Chicago planeja passar o Natal em Paris. Porém, em meio às confusões da viagem, um dos filhos, Kevin, acaba esquecido em casa. O garoto de apenas oito anos é obrigado a se virar sozinho e defender a casa de dois insistentes ladrões.",
+    "ano": "1990",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/771"
+  },
+  {
+    "nome": "Duna",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+    "sinopse": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem cuja família toma o controle do planeta deserto Arrakis, também conhecido como Duna. A única fonte da especiaria Melange, a substância mais importante do cosmos, Arrakis se mostra ser um planeta nem um pouco fácil de governar.",
+    "ano": "2021",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/438631"
+  },
+  {
+    "nome": "Vingadores: Guerras Secretas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+    "sinopse": "Futuro filme da fase 6 do Universo Cinematográfico Marvel (UCM) que marcará o final da Saga do Multiverso. Informações da história ainda não reveladas.",
+    "ano": "2027",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1003598"
+  },
+  {
+    "nome": "Ramayana: O Nascimento de uma Lenda",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+    "sinopse": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/656908"
+  },
+  {
+    "nome": "Cara-de-Barro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "sinopse": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, explorando a perda da identidade e da humanidade, o amor corrosivo e o lado sombrio da ambição científica.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1400940"
+  },
+  {
+    "nome": "A Guerra dos Mundos",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yY5CbfXBxsPvYi0TzmaCP7uunnn.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+    "sinopse": "Will Radford é um renomado analista de cibersegurança do Departamento de Segurança Interna dos Estados Unidos, encarregado de rastrear possíveis ameaças à segurança nacional por meio de um programa de vigilância em massa. No entanto, um ataque inesperado por uma entidade desconhecida o leva a suspeitar que o governo esteja escondendo algo dele… e do restante do mundo.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/755898"
+  },
+  {
+    "nome": "Eu Sou o Rocky",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+    "sinopse": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1286656"
+  },
+  {
+    "nome": "Vingadores: Guerra Infinita",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/A4kvp7vY1BDLrrQIagRCffLKj1t.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "sinopse": "Homem de Ferro, Thor, Hulk e os Vingadores se unem para combater seu inimigo mais poderoso, o maligno Thanos. Em uma missão para coletar todas as seis pedras infinitas, Thanos planeja usá-las para infligir sua vontade maléfica sobre a realidade.",
+    "ano": "2018",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/299536"
+  },
+  {
+    "nome": "Dia Ruim",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+    "sinopse": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1515392"
+  },
+  {
+    "nome": "Interestelar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tR1XVa5bxgdh2bRw2u0DzrgkO2l.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+    "sinopse": "As reservas naturais da Terra estão chegando ao fim e um grupo de astronautas recebe a missão de verificar possíveis planetas para receberem a população mundial, possibilitando a continuação da espécie. Cooper é chamado para liderar o grupo e aceita a missão sabendo que pode nunca mais ver os filhos. Ao lado de Brand, Jenkins e Doyle, ele seguirá em busca de um novo lar.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/157336"
+  },
+  {
+    "nome": "Os Vingadores: The Avengers",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/PtSapjHdDjlVcsqdEo0u7rDE6i.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "sinopse": "Loki, o irmão de Thor, ganha acesso ao poder ilimitado do cubo cósmico ao roubá-lo de dentro das instalações da S.H.I.E.L.D. Nick Fury, o diretor desta agência internacional que mantém a paz, logo reúne os únicos super-heróis que serão capazes de defender a Terra de ameaças sem precedentes. Homem de Ferro, Capitão América, Hulk, Thor, Viúva Negra e Gavião Arqueiro formam o time dos sonhos de Fury, mas eles precisam aprender a colocar os egos de lado e agir como um grupo em prol da humanidade.",
+    "ano": "2012",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/24428"
+  },
+  {
+    "nome": "O Gatola da Cartola",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+    "sinopse": "O Gatola da Cartola assume sua tarefa mais difícil até agora no I.I.I.I. — Instituto para Instituir a Imaginação e a Inspiração: animar e alegrar Gabby e Sebastian, dois irmãos com dificuldade para se adaptar à cidade para a qual acabaram de se mudar. Conhecido por levar as situações longe demais, esta pode ser a última chance de o agente do caos provar seu valor... ou perder seu chapéu mágico!",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1117898"
+  },
+  {
+    "nome": "Resident Evil",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvyELIxZaRnctGLp1rOqbNbXxP8.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+    "sinopse": "Bryan, um tranquilo entregador de órgãos, é enviado para uma entrega noturna no Hospital Geral de Raccoon City. No caminho por uma estrada montanhosa coberta de neve, ele acidentalmente atropela uma mulher desconhecida. Ela sobrevive, mas algo está muito errado. Ao tentar ajudar, Bryan se depara com um surto em larga escala envolvendo mutações horríveis com tentáculos e monstruosidades bioengenheiradas.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1423191"
+  },
+  {
+    "nome": "Oppenheimer",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dUPQszWoRSE9FucJTbVp2bwEi9G.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+    "sinopse": "A história do físico americano J. Robert Oppenheimer, seu papel no Projeto Manhattan e no desenvolvimento da bomba atômica durante a Segunda Guerra Mundial, e o quanto isso mudaria a história do mundo para sempre.",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/872585"
+  },
+  {
+    "nome": "Os Vingadores: The Avengers",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/PtSapjHdDjlVcsqdEo0u7rDE6i.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "sinopse": "Loki, o irmão de Thor, ganha acesso ao poder ilimitado do cubo cósmico ao roubá-lo de dentro das instalações da S.H.I.E.L.D. Nick Fury, o diretor desta agência internacional que mantém a paz, logo reúne os únicos super-heróis que serão capazes de defender a Terra de ameaças sem precedentes. Homem de Ferro, Capitão América, Hulk, Thor, Viúva Negra e Gavião Arqueiro formam o time dos sonhos de Fury, mas eles precisam aprender a colocar os egos de lado e agir como um grupo em prol da humanidade.",
+    "ano": "2012",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/24428"
+  },
+  {
+    "nome": "Tigre de Papel",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+    "sinopse": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1381273"
+  },
+  {
+    "nome": "Vingadores: Ultimato",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q6725aR8Zs4IwGMXzZT8aC8lh41.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "sinopse": "Após os eventos devastadores de \"Vingadores: Guerra Infinita\", o universo está em ruínas devido aos esforços do Titã Louco, Thanos. Com a ajuda de aliados remanescentes, os Vingadores devem se reunir mais uma vez a fim de desfazer as ações de Thanos e restaurar a ordem no universo de uma vez por todas, não importando as consequências.",
+    "ano": "2019",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/299534"
+  },
+  {
+    "nome": "Confusão em Família 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+    "sinopse": "Duas famílias cujos caminhos se cruzaram pela primeira vez em meio ao caos de um casamento anos atrás se veem envolvidas no caos mais uma vez.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1301248"
+  },
+  {
+    "nome": "Devoradores de Estrelas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+    "sinopse": "O professor de ciências Ryland Grace acorda em uma espaçonave a anos-luz de casa, sem nenhuma lembrança de quem é ou como chegou ali. À medida que sua memória retorna, ele começa a descobrir sua missão: resolver o enigma de uma substância misteriosa que está fazendo o Sol morrer. Ele precisará recorrer ao seu conhecimento científico e a ideias nada convencionais para salvar tudo na Terra da extinção… mas uma amizade inesperada pode significar que ele não terá que fazer isso sozinho.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/687163"
+  },
+  {
+    "nome": "Batman: A Queda do Morcego - Parte 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/XMh9LF4wouL01MKF1LMgqLAkwG.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "sinopse": "O Asilo Arkham foi destruído e seus internos estão soltos em Gotham. Batman corre para capturar seus maiores inimigos, mas é levado ao limite físico e mental em um confronto final contra uma nova ameaça: Bane.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1389765"
+  },
+  {
+    "nome": "O Bosque Selvagem",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "sinopse": "A determinada adolescente Prue McKeel embarca em uma missão desesperada de resgate depois que seu irmão caçula é sequestrado por um bando de corvos. Acompanhada por seu colega de classe desajeitado, mas leal, Curtis Mehlberg, Prue navega por um mundo habitado por animais falantes, bandidos e figuras poderosas movidas pela dor e pela ambição. À medida que a dupla é arrastada para um conflito que ameaça o equilíbrio da própria floresta, Prue precisa descobrir uma força e uma crença que jamais soube que possuía.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/791523"
+  },
+  {
+    "nome": "Tudo Pode Ser Visto",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "sinopse": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada passo seu. O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada alucinante de três anos rumo ao abismo.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1765072"
+  },
+  {
+    "nome": "Quarteto Fantástico: Primeiros Passos",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8F2vIxWycANHW763lnx2hJVtjDC.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+    "sinopse": "No vibrante cenário de um mundo retrofuturista inspirado nos anos 1960, a Primeira Família da Marvel é forçada a equilibrar seus papéis como heróis com a força de seus laços familiares, enquanto defendem a Terra de um deus espacial voraz chamado Galactus e sua enigmática arauta, a Surfista Prateada.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/617126"
+  },
+  {
+    "nome": "O Último Batedor de Carteiras",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPeyzJG9l7ZIXVO9NuZ6WFhkMny.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+    "sinopse": "Harry Lehman é um batedor de carteiras veterano que continua na ativa, mas com rendimentos cada vez menores em uma Nova York profundamente transformada. As carteiras cheias de dinheiro foram substituídas por cartões de crédito fáceis de cancelar, e Harry luta para sobreviver enquanto cuida de Rosie, sua esposa com deficiência. Quando ele inadvertidamente rouba e repassa um valioso pen drive, inicia uma corrida contra o tempo para devolver o objeto, ou terá de enfrentar a fúria de uma vingativa família de criminosos.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1458099"
+  },
+  {
+    "nome": "คุณยายวรนาฏ",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1480276"
+  },
+  {
+    "nome": "Obsessão",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+    "sinopse": "Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1339713"
+  },
+  {
+    "nome": "Um Sonho de Liberdade",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/umX3lBhHoTV7Lsci140Yr8VpXyN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "sinopse": "Em 1946, Andy Dufresne, um banqueiro jovem e bem sucedido, tem a sua vida radicalmente modificada ao ser condenado por um crime que nunca cometeu, o homicídio de sua esposa e do amante dela. Ele é mandado para uma prisão que é o pesadelo de qualquer detento, a Penitenciária Estadual de Shawshank, no Maine. Lá ele irá cumprir a pena perpétua. Andy logo será apresentado a Warden Norton, o corrupto e cruel agente penitenciário, que usa a Bíblia como arma de controle e ao Capitão Byron Hadley que trata os internos como animais. Andy faz amizade com Ellis Boyd Redding, um prisioneiro que cumpre pena há 20 anos e controla o mercado negro da instituição.",
+    "ano": "1994",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/278"
+  },
+  {
+    "nome": "Batman: O Cavaleiro das Trevas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dutnVGV9ljCZh84bkTE1TVZ4s4Y.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "sinopse": "Após dois anos desde o surgimento do Batman, os criminosos de Gotham City têm muito o que temer. Com a ajuda do tenente James Gordon e do promotor público Harvey Dent, Batman luta contra o crime organizado. Acuados com o combate, os chefes do crime aceitam a proposta feita pelo Coringa e o contratam para combater o Homem-Morcego.",
+    "ano": "2008",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/155"
+  },
+  {
+    "nome": "Jumanji: Mundo Real",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+    "sinopse": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1260649"
+  },
+  {
+    "nome": "Ebenezer e os Fantasmas do Natal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "sinopse": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1567605"
+  },
+  {
+    "nome": "Missão Resgate de Natal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "sinopse": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1137888"
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJagOzBu9Rdd9BrciseCm3U3MCU.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "sinopse": "Em 1945, Don Corleone é o chefe de uma mafiosa família italiana de Nova York. Ele costuma apadrinhar várias pessoas, realizando importantes favores para elas, em troca de favores futuros. Com a chegada das drogas, as famílias começam uma disputa pelo promissor mercado. Quando Corleone se recusa a facilitar a entrada dos narcóticos na cidade, não oferecendo ajuda política e policial, sua família começa a sofrer atentados para que mudem de posição. É nessa complicada época que Michael, um herói de guerra nunca envolvido nos negócios da família, vê a necessidade de proteger o seu pai e tudo o que ele construiu ao longo dos anos.",
+    "ano": "1972",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/238"
+  },
+  {
+    "nome": "Sárkányok Kabul felett",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+    "sinopse": "A história de um médico húngaro se entrelaça com a luta sacrificial de soldados e a fuga desesperada de refugiados de uma cidade devastada pela guerra.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1481600"
+  },
+  {
+    "nome": "O Anjo da Liberdade",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wQHq1gOipeDJ6GJTB3dQWVJMICN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+    "sinopse": "Henry \"Fitz\" Fitzgerald é um solitário de passado misterioso que vive tranquilo em sua cidade natal. Quando uma poderosa corporação estrangeira chega para tomar as terras da comunidade e lucrar alto, Fitz revela ser ex-soldado das Forças Especiais e desenvolvedor de armas. Ele se torna o que seus inimigos jamais previram: um exército de um homem só, impossível de derrotar.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1562642"
+  },
+  {
+    "nome": "Harry Potter e a Pedra Filosofal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "sinopse": "Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursley. Em seu aniversário de 11 anos ele recebe uma carta que mudará sua vida: um convite para ingressar em Hogwarts, uma Escola de Magia e Bruxaria.",
+    "ano": "2001",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/671"
+  },
+  {
+    "nome": "Coração Selvagem",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4PJa4xVo4SjIsBvTA0yGMKjTBh.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+    "sinopse": "Um ex-soldado ferido e seu cão de guerra aposentado lutam para sobreviver na região do Alasca e encontrar o caminho de volta para casa após um acidente aéreo na mata.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1263337"
+  },
+  {
+    "nome": "Esqueceram de Mim 2: Perdido em Nova York",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qffLHZU9mU0zqmOISnjir2oDEsR.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "sinopse": "Garoto se vê novamente sozinho, quando em virtude de uma confusão no aeroporto que fez com que ele ao invés de embarcar com a família para a Flórida partisse sozinho para Nova York. Mas como tinha o cartão de crédito do pai, ele se hospeda no melhor hotel da cidade, mas também encontra os dois ladrões que tinha enfrentado no passado e que agora planejam se vingar dele.",
+    "ano": "1992",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/772"
+  },
+  {
+    "nome": "Matrix",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDqMDI3xpbB9UQRyeXfei0MXhqb.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "sinopse": "O jovem programador Thomas Anderson é atormentado por estranhos pesadelos em que está sempre conectado por cabos a um imenso sistema de computadores do futuro. À medida que o sonho se repete, ele começa a desconfiar da realidade. Thomas conhece os misteriosos Morpheus e Trinity e descobre que é vítima de um sistema inteligente e artificial chamado Matrix, que manipula a mente das pessoas e cria a ilusão de um mundo real enquanto usa os cérebros e corpos dos indivíduos para produzir energia.",
+    "ano": "1999",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/603"
+  },
+  {
+    "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlvsNCwWEIgwAM23aNzTmMIcPEZ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "sinopse": "Após herdar um anel de seu tio, o hobbit Frodo participa da missão de salvar a Terra-Média do perverso Sauron. Ele precisa conduzir o Um Anel até a Montanha da Perdição e destruí-lo para sempre e, para isso, conta com a aliança de oito bravos companheiros contando com um mago, três hobbits, um elfo, um anão e dois homens.",
+    "ano": "2001",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/120"
+  },
+  {
+    "nome": "Hope: O Primeiro Impacto",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+    "sinopse": "A polícia investiga a presença de uma criatura misteriosa que vem causando tumulto na remota vila de Hope Harbor. Ao seguir os rastros do animal, um grupo de caçadores acaba se tornando sua presa involuntária, dando início a um conflito que se transforma em uma tragédia de proporções cósmicas.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1058424"
+  },
+  {
+    "nome": "Homem de Ferro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mqN7RxojEiPoh3FTSTwOtwg7KAu.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+    "sinopse": "Tony Stark é um industrial bilionário, que também é um brilhante inventor. Ao ser sequestrado ele é obrigado por terroristas a construir uma arma devastadora mas, ao invés disto, constrói uma armadura de alta tecnologia que permite que fuja de seu cativeiro. A partir de então ele passa a usá-la para combater o crime, sob o alter ego do Homem de Ferro.",
+    "ano": "2008",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1726"
+  },
+  {
+    "nome": "Roubo pelos Mares 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/11zuOARMlyXJahBbRFSX93rPdMz.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+    "sinopse": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1417487"
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+    "sinopse": "Chihiro e seus pais estão se mudando para uma cidade diferente. A caminho da nova casa, o pai decide pegar um atalho. Eles se deparam com uma mesa repleta de comida, embora ninguém esteja por perto. Chihiro sente o perigo, mas seus pais começam a comer. Quando anoitece, eles se transformam em porcos. Agora, apenas Chihiro pode salvá-los.",
+    "ano": "2001",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/129"
+  },
+  {
+    "nome": "Street Fighter",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yxLlhLztByJ7vQA8PzaCLtSh77G.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "sinopse": "Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1153576"
+  },
+  {
+    "nome": "Thunderbolts*",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zkysYSX51ddSPQuiDTjkGCS6vyh.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+    "sinopse": "Depois de se verem presos em uma armadilha mortal, uma equipe não convencional de sete anti-heróis deve embarcar em uma missão perigosa que os forçará a confrontar os cantos mais sombrios de seus passados.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/986056"
+  },
+  {
+    "nome": "Homem-Aranha: Sem Volta Para Casa",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fVzXp3NwovUlLe7fvoRynCmBPNc.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "sinopse": "Peter Parker é desmascarado e não consegue mais separar sua vida normal dos grandes riscos de ser um super-herói. Quando ele pede ajuda ao Doutor Estranho, os riscos se tornam ainda mais perigosos, e o forçam a descobrir o que realmente significa ser o Homem-Aranha...",
+    "ano": "2021",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/634649"
+  },
+  {
+    "nome": "Parasita",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bNGW8zYA91VqTZfV3jnKHPEKKvB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+    "sinopse": "A família de Ki-taek, desempregada e vivendo em condições precárias, encontra uma oportunidade de mudar de vida ao se infiltrar na rotina de uma família rica.",
+    "ano": "2019",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/496243"
+  },
+  {
+    "nome": "Uma Pitada de Açúcar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/42DuIn8shpyDx7DPB2G7szHJG0w.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "sinopse": "A vida de uma dona de uma padaria de Chicago dá uma reviravolta extraordinária quando uma revelação misteriosa a leva a uma jornada de redenção, forçando-a a confrontar seu passado e abraçar novas possibilidades.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1559982"
+  },
+  {
+    "nome": "Vingadores: Era de Ultron",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uvzqTsRmUzk9mJVzX8cMSWMyM5l.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+    "sinopse": "Ao tentar proteger o planeta de ameaças, Tony Stark constrói um sistema de inteligência artificial que cuidaria da paz mundial. O projeto acaba dando errado e gera o nascimento do Ultron. Com o destino da Terra em jogo, os Vingadores terão que se unir para mais uma vez salvar a raça humana da extinção.",
+    "ano": "2015",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/99861"
+  },
+  {
+    "nome": "Deadpool & Wolverine",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cJFqqiDYprqExaXatu4AaoMzDG2.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+    "sinopse": "Um apático Wade Wilson trabalha duro na vida civil. Seus dias como mercenário moralmente flexível, Deadpool, ficaram para trás. Quando seu planeta enfrenta uma ameaça, Wade deve relutantemente vestir-se novamente com um ainda mais relutante... relutante? Mais relutante? Ele deve convencer um Wolverine relutante em... Porra. As sinopses são tão estúpidas.",
+    "ano": "2024",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/533535"
+  },
+  {
+    "nome": "Clube da Luta",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCICnh7QBH0gzYaTQChBDDVIKdm.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+    "sinopse": "Um homem deprimido que sofre de insônia conhece um estranho vendedor de sabonetes chamado Tyler Durden. Eles formam um clube clandestino com regras rígidas onde lutam com outros homens cansados de suas vidas mundanas. Mas sua parceria perfeita é comprometida quando Marla chama a atenção de Tyler.",
+    "ano": "1999",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/550"
+  },
+  {
+    "nome": "Clube da Luta",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCICnh7QBH0gzYaTQChBDDVIKdm.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+    "sinopse": "Um homem deprimido que sofre de insônia conhece um estranho vendedor de sabonetes chamado Tyler Durden. Eles formam um clube clandestino com regras rígidas onde lutam com outros homens cansados de suas vidas mundanas. Mas sua parceria perfeita é comprometida quando Marla chama a atenção de Tyler.",
+    "ano": "1999",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/550"
+  },
+  {
+    "nome": "O Grinch",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVvFVBcdUMPgPCnLFICzBEwZxgZ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+    "sinopse": "Um Grinch que odeia o Natal resolve criar um plano para impedir que os habitantes da pequena cidade de Quemlândia possam comemorar a data festiva. Para tanto, na véspera do grande dia, o Grinch resolve invadir as casas das pessoas e furtivamente roubar delas tudo o que esteja relacionado ao Natal.",
+    "ano": "2000",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/8871"
+  },
+  {
+    "nome": "Blade Runner 2049",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/49pANIZXRAdHUiWjjBv4vxPeqRC.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+    "sinopse": "Trinta anos após os acontecimentos do primeiro filme, um novo blade runner, o oficial K da polícia de Los Angeles, desenterra um segredo há muito enterrado que tem o potencial de mergulhar o que resta da sociedade no caos. A descoberta de K o leva a uma busca para encontrar Rick Deckard, um ex-blade runner do LAPD que está desaparecido há 30 anos.",
+    "ano": "2017",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/335984"
+  },
+  {
+    "nome": "O Senhor dos Anéis: O Retorno do Rei",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rU4oIKv5I4C59DpcXKmT7kNwGI0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "sinopse": "O confronto final entre as forças do bem e do mal que lutam pelo controle do futuro da Terra-Média se aproxima. Sauron planeja um grande ataque a Minas Tirith, capital de Gondor, o que faz com que Gandalf e Pippin partam para o local na intenção de ajudar a resistência. Um exército é reunido por Théoden em Rohan, em mais uma tentativa de deter as forças de Sauron. Enquanto isso, Frodo, Sam e Gollum seguem sua viagem rumo à Montanha da Perdição para destruir o Um Anel.",
+    "ano": "2003",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/122"
+  },
+  {
+    "nome": "Médica, Bonita e Solteira",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pI12O5kfQonHy6svQIhc59oOVJt.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rPHvIqO4KuVPxlfwbsnROFbCzQB.jpg",
+    "sinopse": "Bob Weston é o top repórter de uma revista tabloide, desprezível mas altamente rentável, que deve seu sucesso a histórias destacando sexo. Helen Gurley Brown é uma jovem psicóloga brilhante e bonita de 23 anos, que é a autora do best-seller \"Sex and the Single Girl\". Weston percebe que Brown não irá lhe dar uma entrevista, porque ela já foi objeto de um dos seus desprezíveis artigos sensacionalistas. Então ele se disfarça como seu amigo e vizinho Frank Broderick, um fabricante de meias que é totalmente dominado por uma esposa ciumenta. Depois de várias sessões de terapia como paciente da atrativa Dr. Brown, surgem complicações quando o jornalista mulherengo começa a se apaixonar pela linda psicóloga.",
+    "ano": "1964",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/26817"
+  },
+  {
+    "nome": "Titanic",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/As0zX43h3w6kD2NS4uVHu9HKdEh.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "sinopse": "Um artista pobre e uma jovem rica se conhecem e se apaixonam na fatídica jornada do Titanic, em 1912. Embora esteja noiva do arrogante herdeiro de uma siderúrgica, a jovem desafia sua família e amigos em busca do verdadeiro amor.",
+    "ano": "1997",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/597"
+  },
+  {
+    "nome": "Omega",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1796104"
+  },
+  {
+    "nome": "Como Roubar um Banco",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+    "sinopse": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1437511"
+  },
+  {
+    "nome": "Homem-Aranha: Através do Aranhaverso",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBS6y0LYX4kU6pPSBYMdQy6SIHX.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "sinopse": "Miles Morales retorna para o próximo capítulo da saga do Aranhaverso, uma aventura épica que transportará o Homem-Aranha em tempo integral e amigável do bairro do Brooklyn através do Multiverso para unir forças com Gwen Stacy e uma nova equipe de Homens-Aranha para enfrentar com um vilão mais poderoso do que qualquer coisa que eles já encontraram.",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/569094"
+  },
+  {
+    "nome": "Recep İvedik 8 - Bölüm 2: Köstebek",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hviAvNTKn8T9EiL7UfHmWRHICHj.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8GhhH7IS0HdaQacz0RB8LJPSiXE.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1875708"
+  },
+  {
+    "nome": "ประเสริฐ",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3fBaPL34Ny8ajcA4UESrg670hgB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1653298"
+  },
+  {
+    "nome": "Enfeitiçadas: Bem-vindos a Hexe",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "sinopse": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1538497"
+  },
+  {
+    "nome": "A Bola Preta",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+    "sinopse": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1422041"
+  },
+  {
+    "nome": "Godzilla Minus Zero",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+    "sinopse": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1381071"
+  },
+  {
+    "nome": "Whiplash: Em Busca da Perfeição",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2msJb27jMeuA101ox4MuTQK4mDa.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+    "sinopse": "Andrew sonha em ser o melhor baterista de sua geração. Ele chama a atenção do impiedoso mestre do jazz Terence Fletcher, que ultrapassa os limites e transforma seu sonho em uma obsessão, colocando em risco a saúde física e mental do jovem músico.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/244786"
+  },
+  {
+    "nome": "Scene",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "sinopse": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1402181"
+  },
+  {
+    "nome": "O Grinch",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hGnQmQARgtXtoesIGAsmmTbMKfH.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "sinopse": "O Grinch é um ser verde que não suporta o Natal e, todo ano, precisa impedir que os habitantes da cidade vizinha de Quemlândia comemorem a data. Decidido a acabar com a festa, ele resolve invadir os lares dos vizinhos e roubar tudo o que está relacionado ao Natal.",
+    "ano": "2018",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/360920"
+  },
+  {
+    "nome": "Doutor Estranho no Multiverso da Loucura",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7pLIVfovuIf2KQOOvMsKx3Lanrg.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+    "sinopse": "Doutor Estranho, com a ajuda de aliados místicos antigos e novos, atravessa as perigosas realidades alternativas e alucinantes do Multiverso para enfrentar um novo adversário misterioso.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/453395"
+  },
+  {
+    "nome": "Batman: A Queda do Morcego - Parte 1",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOeLi6uIhAlWchS7ZkgDwWSavYT.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+    "sinopse": "O Asilo Arkham foi destruído, e todos os seus detentos foram soltos em Gotham City. Enquanto corre contra o tempo para capturar alguns de seus maiores inimigos, Batman é levado ao limite de suas capacidades físicas e mentais, rumo a um confronto final contra uma nova ameaça: o homem chamado Bane!",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1560520"
+  },
+  {
+    "nome": "Mad Max: Estrada da Fúria",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tH64gzAHDFg7EFcgfkkZyHdGM5P.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+    "sinopse": "Em um mundo apocalíptico, Max Rockatansky acredita que a melhor forma de sobreviver é não depender de ninguém. Porém, após ser capturado pelo tirano Immortan Joe e seus rebeldes, Max se vê no meio de uma guerra mortal, iniciada pela imperatriz Furiosa que tenta salvar um grupo de garotas. Também tentando fugir, Max aceita ajudar Furiosa. Dessa vez, o tirano Joe está ainda mais implacável pois teve algo insubstituível roubado.",
+    "ano": "2015",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/76341"
+  },
+  {
+    "nome": "Toy Story 5",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jTN1hdfP88Km63waezqIN1uUqT3.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "sinopse": "O trabalho de Buzz, Woody, Jessie e do resto da gangue fica exponencialmente mais difícil quando eles enfrentam uma nova ameaça à diversão: a tecnologia.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1084244"
+  },
+  {
+    "nome": "Pulp Fiction: Tempo de Violência",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tptjnB2LDbuUWya9Cx5sQtv5hqb.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+    "sinopse": "Vincent Vega e Jules Winnfield são dois assassinos profissionais que trabalham fazendo cobranças para Marsellus Wallace, um poderosos gângster. Vega é forçado a sair com a garota do chefe, temendo passar dos limites. Enquanto isso, o pugilista Butch Coolidge se mete em apuros por ganhar uma luta que deveria perder.",
+    "ano": "1994",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/680"
+  },
+  {
+    "nome": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1384528"
+  },
+  {
+    "nome": "O Amor Não Tira Férias",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TvrnjDdIACRp9Jy4KWO3VxrUrg.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "sinopse": "Amanda Woods e Iris Simpkins estão desesperadas por mudanças de ares depois de uma série de problemas com os homens. Numa troca de residências temporária, Amanda viaja para Londres, enquanto Iris parte para Los Angeles, cidades que não conhecem, mas onde rapidamente se integram.",
+    "ano": "2006",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1581"
+  },
+  {
+    "nome": "Duro de Matar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PD0HHoyVVAEUhep9JhlKtgyl8m.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "sinopse": "O policial de Nova York John McClane está visitando sua família no Natal. Ele participa de uma confraternização de fim de ano na sede da empresa japonesa em que a esposa trabalha. A festa é interrompida por terroristas que invadem o edifício de luxo. McClane não demora a perceber que não há ninguém para salvá-los, a não ser ele próprio.",
+    "ano": "1988",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/562"
+  },
+  {
+    "nome": "Homem-Aranha",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/RbZQL5hXmydecu82UHw9ZGyytB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+    "sinopse": "Peter Parker é um jovem estudioso que vive com seus tios, Ben e May, desde que seus pais faleceram. Peter tem dificuldade em se relacionar com seus colegas, por ser tímido e por eles o considerarem um nerd. Até que, em uma demonstração científica, um acidente inesperado faz com que uma aranha modificada geneticamente pique Peter. A partir de então seu corpo é quimicamente alterado pela picada da aranha.",
+    "ano": "2002",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/557"
+  },
+  {
+    "nome": "Forrest Gump: O Contador de Histórias",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/d74WpIsH8379TIL4wUxDneRCYv2.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+    "sinopse": "Quarenta anos da história dos Estados Unidos, vistos pelos olhos de Forrest Gump, um rapaz com QI abaixo da média e com boas intenções. Por obra do acaso, ele consegue participar de momentos cruciais, como a Guerra do Vietnã e o Caso Watergate, mas continua pensando no seu amor de infância, Jenny Curran.",
+    "ano": "1994",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/13"
+  },
+  {
+    "nome": "Scene",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "sinopse": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1402181"
+  },
+  {
+    "nome": "A Felicidade Não Se Compra",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/u9oQTcUTcWxJwv60JkGVjIBzfuB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "sinopse": "Em Bedford Falls, no Natal, George Bailey, que sempre ajudou a todos, pensa em se suicidar saltando de uma ponte, em razão das maquinações de Henry Potter, o homem mais rico da região. Mas tantas pessoas oram por ele que Clarence, um anjo que espera há 220 anos para ganhar asas, é mandado à Terra para tentar fazer George mudar de ideia, mostrando sua importância para todos através de flashbacks.",
+    "ano": "1946",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1585"
+  },
+  {
+    "nome": "Dia D",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pmff1wjKrgJi92PPr346lAifzlg.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+    "sinopse": "O mundo entra em colapso quando uma meteorologista, em plena transmissão ao vivo, é dominada por uma força invisível, perdendo a fala e emitindo sons perturbadores. Enquanto fenômenos inexplicáveis e sinais de controle mental em massa se espalham, um informante tenta expor segredos governamentais guardados por décadas.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1275779"
+  },
+  {
+    "nome": "Coyote vs. Acme",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eZX2GyAJt5k0bL4OJbZGDvvxESD.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+    "sinopse": "Após décadas de falhas catastróficas com os produtos ACME em sua caçada ao Papa-Léguas, Wile E. Coyote decide que é hora de buscar justiça e processar a corporação. Ao lado de um advogado azarado, Coyote trava uma batalha jurídica épica contra o impiedoso CEO da companhia. Enquanto enfrentam o sistema, a dupla desenvolve uma amizade improvável e luta para provar que a culpa de tantos desastres nunca foi do instinto, mas sim de defeitos de fabricação.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1204680"
+  },
+  {
+    "nome": "O Nascimento de Cristo: ZERO D.C.",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+    "sinopse": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1408207"
+  },
+  {
+    "nome": "Capitão América: Guerra Civil",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dsvUR5aEVSkB1Sro7nT6Khqik71.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
+    "sinopse": "Depois do ataque de Ultron, os políticos decidem controlar os Vingadores, já que suas ações afetam toda a humanidade. A decisão coloca o Capitão América em rota de colisão com o Homem de Ferro.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/271110"
+  },
+  {
+    "nome": "Guerra nas Estrelas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dw7X9YPjjAfIxKHW04V64Bb9TB0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "sinopse": "A princesa Leia é mantida refém pelas forças imperiais comandadas por Darth Vader. Luke Skywalker e Han Solo precisam libertá-la e restaurar a liberdade e a justiça na galáxia.",
+    "ano": "1977",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/11"
+  },
+  {
+    "nome": "Férias Frustradas de Natal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cSkGfMmrtNqd3MmFtBFoq1Ruc8p.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "sinopse": "Clark Griswolds (Chevy Chase) promete à sua família um Natal maravilhoso. Ele enfeita a casa com mais de 20 mil luzes e prepara uma árvore que não cabe nem na sala de estar. Com tudo pronto, ele convida o resto da família para estar com eles. Quando chega a véspera do dia 24, depois de meses de preparo, as coisas não saem tão bem quanto o planejado, a começar por um peru explosivo e um gato enroscado nas luzinhas de Natal.",
+    "ano": "1989",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/5825"
+  },
+  {
+    "nome": "Simplesmente Amor",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zoZvqAlIt6U8XWyo2ROU2SpTVAc.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "sinopse": "Nove histórias que se entrelaçam mostrando as complexidades da emoção que nos conecta a todos: o amor. Entre os personagens, o belo recém-eleito primeiro-ministro britânico, David, que se apaixona por uma jovem funcionária. Uma desenhista gráfica, Sarah, cuja devoção a seu irmão, doente mental, complica sua vida amorosa. Harry, um homem casado tentado por sua atraente nova secretária. São vidas e amores que se misturam na romântica Londres, e atingem o seu clímax na noite de Natal.",
+    "ano": "2003",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/508"
+  },
+  {
+    "nome": "O Expresso Polar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/adXE99ie9wBdpdvdrB2HDpl9aoV.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "sinopse": "Na véspera de Natal, um garoto embarca em um misterioso trem rumo ao Polo Norte, onde viverá uma aventura mágica que colocará à prova sua fé no espírito natalino.",
+    "ano": "2004",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/5255"
+  },
+  {
+    "nome": "Três Horas Para Viver",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cFpgpQi2IJlsffcO8FqEw4x1Rm2.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+    "sinopse": "Um transportador de elite embarca em uma missão urgente: entregar um órgão vital para salvar a vida de uma garotinha de sete anos. O que parecia ser uma tarefa objetiva logo se transforma em uma corrida frenética contra o tempo quando uma perigosa organização criminosa entra em cena para impedir o sucesso da entrega.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1377237"
+  },
+  {
+    "nome": "Código: Vingança",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gVZgjKIsXZOT3cNZm5PJZBtQRaG.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+    "sinopse": "Após testemunhar o assassinato de seu chefe bilionário e ser injustamente incriminado pelo crime, Cole Reed embarca em um navio cargueiro em uma cruzada solitária para vingar a morte do chefe. No entanto, à medida que avança em sua missão, ele descobre que está no centro de uma perigosa conspiração internacional.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1288445"
+  },
+  {
+    "nome": "Backrooms: Um Não-Lugar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+    "sinopse": "Em 1990, o vendedor de móveis Clark descobre em sua loja um portal para os \"Backrooms\", um labirinto infinito de escritórios surreais. Fascinado, ele convence sua funcionária Kat e o namorado dela a mapearem as anomalias do local. Após o desaparecimento de Clark, sua terapeuta, a Dra. Mary Kline, mergulha na dimensão impossível para resgatá-lo, sendo forçada a confrontar seus próprios traumas enquanto busca uma saída.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1083381"
+  },
+  {
+    "nome": "Homem-Aranha: No Aranhaverso",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ybQSBSrINtjWsJQ6Ih8sva8HlEZ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "sinopse": "Miles Morales é um jovem negro do Brooklyn que se tornou o Homem-Aranha inspirado no legado de Peter Parker, já falecido. Entretanto, ao visitar o túmulo de seu ídolo em uma noite chuvosa, ele é surpreendido com a presença do próprio Peter, vestindo o traje do herói aracnídeo sob um sobretudo. A surpresa fica ainda maior quando Miles descobre que ele veio de uma dimensão paralela, assim como outras variações do Homem-Aranha.",
+    "ano": "2018",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/324857"
+  },
+  {
+    "nome": "Backrooms: Um Não-Lugar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+    "sinopse": "Em 1990, o vendedor de móveis Clark descobre em sua loja um portal para os \"Backrooms\", um labirinto infinito de escritórios surreais. Fascinado, ele convence sua funcionária Kat e o namorado dela a mapearem as anomalias do local. Após o desaparecimento de Clark, sua terapeuta, a Dra. Mary Kline, mergulha na dimensão impossível para resgatá-lo, sendo forçada a confrontar seus próprios traumas enquanto busca uma saída.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1083381"
+  },
+  {
+    "nome": "Coyote vs. Acme",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eZX2GyAJt5k0bL4OJbZGDvvxESD.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+    "sinopse": "Após décadas de falhas catastróficas com os produtos ACME em sua caçada ao Papa-Léguas, Wile E. Coyote decide que é hora de buscar justiça e processar a corporação. Ao lado de um advogado azarado, Coyote trava uma batalha jurídica épica contra o impiedoso CEO da companhia. Enquanto enfrentam o sistema, a dupla desenvolve uma amizade improvável e luta para provar que a culpa de tantos desastres nunca foi do instinto, mas sim de defeitos de fabricação.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1204680"
+  },
+  {
+    "nome": "Férias Frustradas de Natal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cSkGfMmrtNqd3MmFtBFoq1Ruc8p.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "sinopse": "Clark Griswolds (Chevy Chase) promete à sua família um Natal maravilhoso. Ele enfeita a casa com mais de 20 mil luzes e prepara uma árvore que não cabe nem na sala de estar. Com tudo pronto, ele convida o resto da família para estar com eles. Quando chega a véspera do dia 24, depois de meses de preparo, as coisas não saem tão bem quanto o planejado, a começar por um peru explosivo e um gato enroscado nas luzinhas de Natal.",
+    "ano": "1989",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/5825"
+  },
+  {
+    "nome": "O Expresso Polar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/adXE99ie9wBdpdvdrB2HDpl9aoV.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "sinopse": "Na véspera de Natal, um garoto embarca em um misterioso trem rumo ao Polo Norte, onde viverá uma aventura mágica que colocará à prova sua fé no espírito natalino.",
+    "ano": "2004",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/5255"
+  },
+  {
+    "nome": "Free Guy: Assumindo o Controle",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zEAl0w90NxNcXtFPlHyivFlZkbt.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg",
+    "sinopse": "Um caixa de banco preso a uma entediante rotina tem sua vida virada de cabeça para baixo quando ele descobre que é personagem em um brutalmente realista vídeo game de mundo aberto. Agora ele precisa aceitar sua realidade e lidar com o fato de que é o único que pode salvar o mundo.",
+    "ano": "2021",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/550988"
+  },
+  {
+    "nome": "Capitão América: Guerra Civil",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dsvUR5aEVSkB1Sro7nT6Khqik71.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
+    "sinopse": "Depois do ataque de Ultron, os políticos decidem controlar os Vingadores, já que suas ações afetam toda a humanidade. A decisão coloca o Capitão América em rota de colisão com o Homem de Ferro.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/271110"
+  },
+  {
+    "nome": "Tipo Irmãs",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+    "sinopse": "Nesta comédia de ação diferente e encantadora, Lilith, a meia-irmã \"malvada\" da Cinderela, rouba a varinha da Fada Madrinha e vira do avesso a clássica história.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1595124"
+  },
+  {
+    "nome": "Avatar Aang: O Último Mestre do Ar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tiUtJXN4OZaK2PQM0q8mbbBgKS4.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+    "sinopse": "O Avatar Aang, o último mestre do ar do mundo, toma conhecimento de um poder antigo que poderia salvar sua cultura da extinção. Com a ajuda de seus amigos, ele embarca em uma busca global para encontrá-lo antes que caia em mãos erradas e ameace destruir a paz que eles sacrificaram tudo para alcançar.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/980431"
+  },
+  {
+    "nome": "Outra Mamãe",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hiuBB4ZqGbL7uihdVPUahFtg7Zr.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+    "sinopse": "Uma menina de 8 anos, filha de um casal que enfrenta problemas conjugais, encara uma entidade sinistra que sai do seu armário e torna-se cada vez mais ameaçadora para a família.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1400837"
+  },
+  {
+    "nome": "Guerra nas Estrelas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dw7X9YPjjAfIxKHW04V64Bb9TB0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "sinopse": "A princesa Leia é mantida refém pelas forças imperiais comandadas por Darth Vader. Luke Skywalker e Han Solo precisam libertá-la e restaurar a liberdade e a justiça na galáxia.",
+    "ano": "1977",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/11"
+  },
+  {
+    "nome": "Zootopia 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sOgzzmyHJ3uWjEU509AwrcXoE71.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+    "sinopse": "Os detetives Judy Hopps e Nick Wilde se encontram na trilha sinuosa de um réptil misterioso que chega a Zootopia e vira a metrópole dos mamíferos de cabeça para baixo.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1084242"
+  },
+  {
+    "nome": "O Senhor dos Anéis: As Duas Torres",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCs8vxvScCqVM3YFMQIdbrdFEhu.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+    "sinopse": "Após a captura de Merry e Pippin pelos orcs, a Sociedade do Anel é dissolvida. Frodo e Sam seguem sua jornada rumo à Montanha da Perdição para destruir o anel e serão obrigados a confiar no misterioso Gollum. Enquanto isso, Aragorn, o elfo e o arqueiro Legolas e o anão Gimli partem para resgatar os hobbits sequestrados e chegam ao reino de Rohan, onde o rei Théoden foi vítima de uma maldição mortal de Saruman.",
+    "ano": "2002",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/121"
+  },
+  {
+    "nome": "Michael",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKWVxVJ5Q0JcQKj2Z8Hu5Qwo7s2.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+    "sinopse": "A história da vida de Michael Jackson além da música, traçando sua jornada desde a descoberta de seu talento extraordinário como líder dos Jackson Five até o artista visionário cuja ambição criativa impulsionou uma busca implacável para se tornar o maior artista do mundo.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/936075"
+  },
+  {
+    "nome": "Um Duende em Nova York",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zZVJr3jAueYRSiaKx98gzzRpFGp.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "sinopse": "Buddy (Will Ferrell) foi criado no Pólo Norte e, apesar de ser um humano, acaba se transformando em um elfo. Após ter problemas na comunidade em que vive, Buddy decide largar tudo e partir rumo a Nova York. Seu objetivo é encontrar Walter (James Caan), seu pai, mas logo se decepciona ao saber que ele é um grande sovina e não acredita em Papai Noel.",
+    "ano": "2003",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/10719"
+  },
+  {
+    "nome": "A Chegada",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rDwbFpn6z5HJUgDjpfhEePx8VI.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "sinopse": "Quando seres interplanetários deixam marcas na Terra, a Dra. Louise Banks, uma linguista especialista no assunto, é procurada por militares para traduzir os sinais e desvendar se os alienígenas representam uma ameaça. No entanto, a resposta para todas as perguntas e mistérios coloca em risco  a vida de Louise e a de toda a humanidade.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/329865"
+  },
+  {
+    "nome": "Борьба продолжается",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nD4fHVcjx3l0m0DEladwHbDW3NS.jpg",
+    "fundo": "",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "1939",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1851990"
+  },
+  {
+    "nome": "Digger",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qelG58fO3tOSPrDVzOW8hfxY3V.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+    "sinopse": "O homem mais poderoso do mundo embarca em uma missão frenética para provar que é o salvador da humanidade, antes que o desastre desencadeado por ele destrua tudo.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1248832"
+  },
+  {
+    "nome": "Your Name.",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bMOKAjTU1TNUjRSF7icldbii06u.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+    "sinopse": "Mitsuha é a filha do prefeito de uma pequena cidade, mas sonha em tentar a sorte em Tóquio. Taki trabalha em um restaurante em Tóquio e deseja largar o seu emprego. Os dois não se conhecem, mas estão conectados pelas imagens de seus sonhos.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/372058"
+  },
+  {
+    "nome": "Homem-Aranha: De Volta ao Lar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1nkwRL17cAGO8A1yu3miRBdvOsl.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+    "sinopse": "Depois de atuar ao lado dos Vingadores, chegou a hora de Peter Parker voltar para casa e para a sua vida, já não mais tão normal.",
+    "ano": "2017",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/315635"
+  },
+  {
+    "nome": "Avatar: O Caminho da Água",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hm6nONQOgVpKmRK5YUX9EqfJ0NH.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+    "sinopse": "12 anos depois de explorar Pandora e se juntar aos Na'vi, Jake Sully formou uma família com Neytiri e se estabeleceu entre os clãs do novo mundo. Porém, a paz não durará para sempre.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/76600"
+  },
+  {
+    "nome": "Guardiões da Galáxia: Vol. 3",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4yycSPnchdNAZirGkmCYQwTd3cr.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+    "sinopse": "Peter Quill, que ainda está se recuperando da perda de Gamora, tem que reunir a sua equipe para defender o universo e proteger um dos seus. Uma missão que, se não for concluída com sucesso, pode levar ao fim dos Guardiões como os conhecemos.",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/447365"
+  },
+  {
+    "nome": "Top Gun: Maverick",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPbuLGVSJHATkW9fX9L3h1wM0Pa.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "sinopse": "Depois de mais de 30 anos de serviço como um dos principais aviadores da Marinha, Pete \"Maverick\" Mitchell está de volta, rompendo os limites como um piloto de testes corajoso. No mundo contemporâneo das guerras tecnológicas, Maverick enfrenta drones e prova que o fator humano ainda é essencial.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/361743"
+  },
+  {
+    "nome": "Sex Drive",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/x1FztHH0DHLVxBZxOS6jsc9kE4f.jpg",
+    "sinopse": "Sheltered Sasha se junta a sua desinibida melhor amiga Kelly em uma escapada, mas resgatar um homem amnésico transforma sua fuga sexy em um jogo mortal de verdade e decepção.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1756943"
+  },
+  {
+    "nome": "Felicidades",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4WReHRwd4BaBUwEpNUSaNL4Qm4a.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+    "sinopse": "Nesta comédia de humor ácido de Álex de la Iglesia, oito pessoas lutam para proteger as próprias vidas e seus segredos ao longo de uma noite macabra.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1619544"
+  },
+  {
+    "nome": "Avatar: Fogo e Cinzas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3almrQT8GnrDjnQeWotdExjJhZm.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+    "sinopse": "Após a devastadora guerra contra a RDA e a perda de seu filho mais velho, Jake Sully e Neytiri enfrentam uma nova ameaça em Pandora: o Povo das Cinzas, uma tribo Na'vi violenta e sedenta por poder, liderada pela implacável Varang. A família de Jake deve lutar por sua sobrevivência e pelo futuro de Pandora em um conflito que os leva aos seus limites emocionais e físicos.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/83533"
+  },
+  {
+    "nome": "A Chegada",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rDwbFpn6z5HJUgDjpfhEePx8VI.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "sinopse": "Quando seres interplanetários deixam marcas na Terra, a Dra. Louise Banks, uma linguista especialista no assunto, é procurada por militares para traduzir os sinais e desvendar se os alienígenas representam uma ameaça. No entanto, a resposta para todas as perguntas e mistérios coloca em risco  a vida de Louise e a de toda a humanidade.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/329865"
+  },
+  {
+    "nome": "De Volta para o Futuro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/i996T0lI1fGtFEowiH3V6eZthL0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "sinopse": "Marty McFly, um típico adolescente americano dos anos 80, acidentalmente é enviado de volta ao ano de 1955 em um carro modificado para ser uma máquino do tempo, inventada por um cientista louco. Durante sua fantástica e maluca viagem no tempo, McFly tem que fazer com que seus futuros pais se encontrem e se apaixonem, para que assim ele possa ir de volta para o futuro.",
+    "ano": "1985",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/105"
+  },
+  {
+    "nome": "Pecadores",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v0Ljeti537c6cNKweuEN0iaU3x4.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+    "sinopse": "Dispostos a deixar suas vidas conturbadas para trás, irmãos gêmeos retornam à sua cidade natal para recomeçar suas vidas do zero, quando descobrem que um mal ainda maior está à espera deles para recebê-los de volta.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1233413"
+  },
+  {
+    "nome": "Zootopia 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sOgzzmyHJ3uWjEU509AwrcXoE71.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+    "sinopse": "Os detetives Judy Hopps e Nick Wilde se encontram na trilha sinuosa de um réptil misterioso que chega a Zootopia e vira a metrópole dos mamíferos de cabeça para baixo.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1084242"
+  },
+  {
+    "nome": "Protegendo Estrelas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "sinopse": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1551025"
+  },
+  {
+    "nome": "Free Guy: Assumindo o Controle",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zEAl0w90NxNcXtFPlHyivFlZkbt.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg",
+    "sinopse": "Um caixa de banco preso a uma entediante rotina tem sua vida virada de cabeça para baixo quando ele descobre que é personagem em um brutalmente realista vídeo game de mundo aberto. Agora ele precisa aceitar sua realidade e lidar com o fato de que é o único que pode salvar o mundo.",
+    "ano": "2021",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/550988"
+  },
+  {
+    "nome": "Jogos Vorazes: A Esperança - Parte 1",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hekpVNWOROZm57RS4OLW0ySkxx9.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
+    "sinopse": "Após sobreviver à temível arena dos Jogos Vorazes, Katniss Everdeen está desanimada e destruída. Depois que a Capital reduziu o Distrito 12 a destroços, ela se refugiou no Distrito 13. Peeta Mellark foi submetido a uma lavagem cerebral, e agora está sob o domínio de Snow. Então, a presidência quer que Katniss lidere uma \"resistência\" e mobilize a população em uma empreitada que irá colocá-la no centro da trama para desmascarar Snow.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/131631"
+  },
+  {
+    "nome": "Avatar",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lRRMQhlOLM9xgvjKKFndOmptqKR.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+    "sinopse": "Apesar de não ter mais os movimentos da perna, o ex-fuzileiro naval Jake Sully ainda sente que pode ser um guerreiro. Sua intuição começa a se tornar realidade quando ele viaja anos-luz até a estação espacial montada no Planeta Pandora. Habitado por grandes seres azuis, os Na´vi, o local tem uma atmosfera fatal para qualquer terrestre. Por isso, oficiais criaram o programa Avatar, em que um corpo biológico, híbrido de humano e Na´vi, pode ser comandado a distância.",
+    "ano": "2009",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/19995"
+  },
+  {
+    "nome": "Thor: Ragnarok",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2K45Fp6koAVoeeYS6aMb9BeNt4F.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/vLmHH8jAy8Jq8uBsLucd3592WGh.jpg",
+    "sinopse": "Thor está preso do outro lado do universo. Ele precisa correr contra o tempo para voltar a Asgard e parar Ragnarok, a destruição de seu mundo, que está nas mãos da poderosa e implacável vilã Hela.",
+    "ano": "2017",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/284053"
+  },
+  {
+    "nome": "12 Homens e uma Sentença",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aiHIhV8c45FzIlbqYlswrrNyQD6.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+    "sinopse": "Um jovem porto-riquenho é acusado do brutal crime de ter matado o próprio pai. Quando ele vai a julgamento, doze jurados se reúnem para decidir a sentença, levando em conta que o réu deve ser considerado inocente até que se prove o contrário. Onze dos jurados têm plena certeza de que ele é culpado, e votam pela condenação, mas um jurado acha que é melhor investigar mais para que a sentença seja correta. Para isso ele terá que enfrentar diferentes interpretações dos fatos, e a má vontade dos outros jurados, que só querem ir logo para suas casas.",
+    "ano": "1957",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/389"
+  },
+  {
+    "nome": "Seven - Os Sete Crimes Capitais",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dZXYPSEaXCeigR2GEuZoukNmLTf.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+    "sinopse": "Quando, a ponto de se aposentar, o detetive William Somerset aborda o último caso com a ajuda do recém-transferido David Mills, eles descobrem uma série de assassinatos. Logo percebem que estão lidando com um assassino que tem como alvo pessoas que ele acredita representar os sete pecados capitais.",
+    "ano": "1995",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/807"
+  },
+  {
+    "nome": "Tudo em Todo o Lugar ao Mesmo Tempo",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2dSZQGwijlXvMSyuGe0FSgrXnv0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+    "sinopse": "Uma imigrante chinesa parte rumo a uma aventura onde, sozinha, precisará salvar o mundo, explorando outros universos e outras vidas que poderia ter vivido. Contudo, as coisas se complicam quando ela fica presa nessa infinidade de possibilidades sem conseguir retornar para casa.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/545611"
+  },
+  {
+    "nome": "O Exterminador do Futuro 2: O Julgamento Final",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eTIY2LO5cDclxgKtCHuvIKdF3c3.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "sinopse": "O jovem John Connor é a chave para a vitória da civilização sobre uma rebelião de robôs do futuro. No entanto, ele torna-se alvo de T-1000, um exterminador que pode assumir a forma que desejar e que foi enviado do futuro para matá-lo. Outro exterminador, o renovado T-800, também é enviado de volta ao passado para proteger o garoto. Quando John e sua mãe embarcam na fuga com T-800, o menino cria um vínculo forte e inesperado com o robô.",
+    "ano": "1991",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/280"
+  },
+  {
+    "nome": "Thor",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aEV9QmgBqjRTdjsvdCgdK89tavQ.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+    "sinopse": "Como filho de Odin, rei dos deuses nórdicos, Thor logo herdará o trono de Asgard de seu idoso pai. Porém, no dia de sua coroação, Thor reage com brutalidade quando os inimigos dos deuses entram no palácio violando o tratado. Como punição, Odin manda Thor para a Terra. Enquanto seu irmão Loki conspira em Asgard, Thor, agora sem seus poderes, enfrenta sua maior ameaça.",
+    "ano": "2011",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/10195"
+  },
+  {
+    "nome": "Maze Runner: Correr ou Morrer",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/efAJzIyjYlgdO7fzfMBJcFZqI5v.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
+    "sinopse": "Num cenário pós-apocalíptico, uma comunidade de rapazes descobre que estão presos num labirinto misterioso. Juntos, terão de descobrir como escapar, resolver o enigma e revelar o arrepiante segredo acerca de quem os colocou ali e por que razão.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/198663"
+  },
+  {
+    "nome": "Toy Story: Um Mundo de Aventuras",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/686F0CEPmI4ZXjFbWtIHQOBwnfI.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "sinopse": "Buzz Lightyear é o novo e sofisticado astronauta de brinquedo do garoto Andy. Buzz não imaginava que encontraria um rival: Woody, um cowboy de brinquedo que, dominado pelo ciúme, acredita ter perdido um lugar precioso no coração do seu dono. Os dois brinquedos vivem brigando até que vão parar nas garras do vizinho, um verdadeiro destruidor de brinquedos. Agora, mais do que nunca, Buzz e Woody precisam precisam se unir para escapar do perigo. Com a ajuda de seus amigos da caixa de brinquedos, eles vão viver uma incrível aventura.",
+    "ano": "1995",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/862"
+  },
+  {
+    "nome": "Pantera Negra",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ubXNpxL2ASSzY0f8Hxv08pOsV2L.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+    "sinopse": "O príncipe T'Challa retorna a Wakanda para ser coroado rei. Assumindo o manto de Pantera Negra, ele vai à caça de um vilão que roubou um precioso metal de seu país.",
+    "ano": "2018",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/284054"
+  },
+  {
+    "nome": "Sobrenatural: Agora Entre Nós",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8IEzyoBOCbKIvJ9DMwHgceJkNsP.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
+    "sinopse": "Um trio de criminosos se infiltra em um bairro tranquilo e força uma nova família a entrar no plano astral, onde descobrem uma verdade aterradora: o Além está se infiltrando no mundo real.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1291595"
+  },
+  {
+    "nome": "As Novas Desventuras de Cliff Booth",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ujzQn2oZ1ilHBVOa9RLUMqw5YSp.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+    "sinopse": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1457866"
+  },
+  {
+    "nome": "O Poderoso Chefão: Parte II",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ViYPhSAPwH2avQjdMl49F8PklB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+    "sinopse": "Após a máfia matar sua família, o jovem Vito foge da sua cidade na Sicília e vai para a América. Vito luta para manter sua família. Ele mata Black Hand Fanucci, que exigia dos comerciantes uma parte dos seus ganhos. Com a morte de Fanucci, o poderio de Vito cresce, mas sua família é o que mais importa para ele. Agora baseado no Lago Tahoe, Michael planeja fazer incursões em Las Vegas e Havana instalando negócios ligados ao lazer, mas descobre que aliados como Hyman Roth estão tentando matá-lo.",
+    "ano": "1974",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/240"
+  },
+  {
+    "nome": "F1: O Filme",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fMcY5hpVZQ0cLKHvFM1mo6GrAr0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+    "sinopse": "Sonny Hayes, a lenda do automobilismo, é persuadido a deixar a aposentadoria para liderar uma equipe de Fórmula 1 em dificuldades—e ser mentor de um jovem piloto famoso—enquanto busca mais uma oportunidade de glória.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/911430"
+  },
+  {
+    "nome": "Harry Potter e o Prisioneiro de Azkaban",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1HdMUghqlgOIvbsU9ZtO40IPRzl.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+    "sinopse": "É o início do terceiro ano na escola de magia e bruxaria de Hogwarts. Harry, Ron e Hermione têm muito o que aprender. Mas uma ameaça ronda a escola e ela se chama Sirius Black. Após doze anos encarcerado na prisão de Azkaban, ele consegue escapar e volta para vingar seu mestre, Lord Voldemort. Para piorar, os Dementores, guardas supostamente enviados para proteger Hogwarts e seguir os passos de Black, parecem ser ameaças ainda mais perigosas.",
+    "ano": "2004",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/673"
+  },
+  {
+    "nome": "Barbie",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP12F7Gutn6CpHYaIPBlDRHlMlk.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+    "sinopse": "No mundo mágico das Barbies, \"Barbieland\", uma das bonecas começa a perceber que não se encaixa como as outras. Depois de ser expulsa, ela parte para uma aventura no \"mundo real\", onde descobre que a beleza está no interior de cada um.",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/346698"
+  },
+  {
+    "nome": "Viva: A Vida é Uma Festa",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6oNm06TPz2vGiPc2I52oXW3JwPS.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+    "sinopse": "Apesar da desconcertante proibição da música imposta pela sua família há várias gerações, Miguel sonha em tornar-se um músico de sucesso como o seu ídolo, Ernesto de la Cruz. Desesperado para provar o seu talento, Miguel encontra-se na deslumbrante e colorida Terra dos Mortos, seguindo uma misteriosa cadeia de acontecimentos. Pelo caminho, conhece o encantador Hector e, juntos, partem numa extraordinária viagem para desvendar a verdadeira história por detrás da história da família de Miguel.",
+    "ano": "2017",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/354912"
+  },
+  {
+    "nome": "Deadpool",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tekExNqal2kcHp8BKiHX5jjxK9J.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/en971MEXui9diirXlogOrPKmsEn.jpg",
+    "sinopse": "Depois de passar por um experimento desonesto que lhe concede um fator de cura acelerado, mas desfigura seu rosto, o ex-agente das Forças Especiais Wade Wilson assume o alter ego de Deadpool. Com suas novas habilidades e um senso de humor sombrio e perverso, Deadpool persegue o homem que quase destruiu sua vida.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/293660"
+  },
+  {
+    "nome": "Capitão América: Admirável Mundo Novo",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
+    "sinopse": "Após se encontrar com o recém-eleito presidente dos EUA, Thaddeus Ross, Sam se vê no meio de um incidente internacional. Ele deve descobrir o motivo por trás de uma conspiração global nefasta antes que o verdadeiro gênio faça o mundo inteiro ser dominado pelo vermelho.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/822119"
+  },
+  {
+    "nome": "O Castelo Animado",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1hTfaEWktMJPxCk5nZNtK7F86C9.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+    "sinopse": "Sophie, uma jovem chapeleira, é transformada em uma mulher idosa por uma bruxa que entra em sua loja e a amaldiçoa. Ela encontra um mago chamado Howl e se vê envolvida em sua resistência em lutar pelo rei.",
+    "ano": "2004",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/4935"
+  },
+  {
+    "nome": "Gladiador",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4DUClyGA6OqjXv6yC0Imf6THGfp.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+    "sinopse": "Nos dias finais do reinado de Marcus Aurelius, o imperador desperta a ira de seu filho Commodus ao tornar pública sua predileção em deixar o trono para Maximus, o comandante do exército romano. Sedento pelo poder, Commodus mata seu pai, assume a coroa e ordena a morte de Maximus, que consegue fugir antes de ser pego e passa a se esconder sob a identidade de um escravo e gladiador do Império Romano.",
+    "ano": "2000",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/98"
+  },
+  {
+    "nome": "Alien: O Oitavo Passageiro",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFHzJrkO1kNIezb6rFog5oCJUEn.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "sinopse": "Quando a tripulação da sonda espacial Nostromo responde a um pedido de socorro vindo de um planeta inóspito, eles descobrem uma forma de vida mortal que se reproduz dentro de humanos. Agora, a tripulação deve lutar para permanecer viva e impedir que a criatura chegue até a Terra.",
+    "ano": "1979",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/348"
+  },
+  {
+    "nome": "Zootopia: Essa Cidade é o Bicho",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/27Ko4be7CeFmq2hVN7lp7TWG1sd.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+    "sinopse": "Em uma cidade de animais antropomórficos, uma raposa fugitiva vigarista e um coelho policial recruta precisam trabalhar juntos para desvendar uma conspiração.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/269149"
+  },
+  {
+    "nome": "Shrek",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wxeqfC221YMptRRdzxlijAh7q8l.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "sinopse": "Em um pântano distante vive Shrek, um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada. Todos eles foram expulsos de suas casas pelo maligno Lorde Farquaad. Determinado a recuperar a tranquilidade, Shrek faz um acordo com Farquaad: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro resgatarem uma princesa que foi aprisionada por um dragão.",
+    "ano": "2001",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/808"
+  },
+  {
+    "nome": "Homem de Ferro 3",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/C7MZwRTjvEy7gkWcLJeBGZFE1w.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+    "sinopse": "Depois de um inimigo reduzir o mundo de Tony Stark a destroços, o Homem de Ferro precisa aprender a confiar em seus instintos para proteger aqueles que ama, especialmente sua namorada, e lutar contra seu maior medo: o fracasso.",
+    "ano": "2013",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/68721"
+  },
+  {
+    "nome": "Harry Potter e a Câmara Secreta",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/811j0Jf2D0mK1U6RxXJoZgOB29n.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+    "sinopse": "De férias na casa de seus tios, Harry Potter recebe a visita de Dobby, um elfo doméstico, que veio avisá-lo para não retornar à Escola de Magia e Bruxaria de Hogwarts, pois lá correrá um grande perigo. Harry não lhe dá ouvidos e decide retornar aos estudos, enfrentando um segundo ano recheado de novidades. Uma delas é a contratação de um novo professor, Gilderoy Lockhart, um grande galã que não perde uma oportunidade de fazer marketing pessoal. Porém, o aviso de Dobby se confirma e logo toda Hogwarts está envolvida em um mistério que resulta no aparecimento de alunos petrificados.",
+    "ano": "2002",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/672"
+  },
+  {
+    "nome": "Борьба продолжается",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nD4fHVcjx3l0m0DEladwHbDW3NS.jpg",
+    "fundo": "",
+    "sinopse": "Sinopse não disponível.",
+    "ano": "1939",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1851990"
+  },
+  {
+    "nome": "Coringa",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xLxgVxFWvb9hhUyCDDXxRPPnFck.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+    "sinopse": "Isolado, intimidado e desconsiderado pela sociedade, o fracassado comediante Arthur Fleck inicia seu caminho como uma mente criminosa após assassinar três homens em pleno metrô. Sua ação inicia um movimento popular contra a elite de Gotham City, da qual Thomas Wayne é seu maior representante.",
+    "ano": "2019",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/475557"
+  },
+  {
+    "nome": "Lobis-Homem",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "sinopse": "Uma história arrepiante sobre devoção, danação e o diabo que existe dentro de nós.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1421903"
+  },
+  {
+    "nome": "Os Bons Companheiros",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sTReXuaND1AjkXUfjl1gqRcuGfI.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+    "sinopse": "A história real de Henry Hill, um garoto meio irlandês e meio siciliano do Brooklyn que é adotado por gangsters do bairro ainda jovem e sobe na hierarquia de uma família da máfia sob a orientação de Jimmy Conway.",
+    "ano": "1990",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/769"
+  },
+  {
+    "nome": "Divertida Mente",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/62SAZfLfzhxJWUFJvfIPMw6QUpE.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+    "sinopse": "Quando Riley, de 11 anos, se muda para uma nova cidade, suas Emoções - Alegria, Medo, Raiva, Nojinho e Tristeza trabalham juntas para ajudá-la na transição. Porém, uma série de eventos faz com que Alegria e Tristeza se envolvam em uma perigosa aventura que virará o mundo de Riley de cabeça para baixo.",
+    "ano": "2015",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/150540"
+  },
+  {
+    "nome": "Operação Natal",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zX2UeAmF8XDBJM3sZ0RS0jLQ8Gg.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "sinopse": "Depois que o Papai Noel – codinome: Das Neves – é sequestrado, o Chefe de Segurança do Polo Norte deve se unir ao mais infame caçador de recompensas do mundo em uma missão global e cheia de ação para salvar o Natal.",
+    "ano": "2024",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/845781"
+  },
+  {
+    "nome": "Guardiões da Galáxia - Vol. 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGtBLu0JAKf5JxhWgmF68HROzCA.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+    "sinopse": "Os Guardiões precisam lutar para manter sua recém descoberta família unida, enquanto descobrem os mistérios sobre o verdadeiro pai de Peter Quill.",
+    "ano": "2017",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/283995"
+  },
+  {
+    "nome": "Kung Fu",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l5Bh9vSUXuigvbPTZxg46sbMKcf.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+    "sinopse": "Dois adolescentes excluídos são treinados por um mestre de kung fu excêntrico e imprevisível, caindo bem no meio de uma rivalidade secular do mundo das artes marciais.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1272405"
+  },
+  {
+    "nome": "Klaus",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/guyZW9AQdTMp2F4esttjyIMMK1k.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "sinopse": "Um carteiro egoísta e um fabricante de brinquedos solitário cultivam uma amizade improvável e levam alegria a uma cidade fria e sombria.",
+    "ano": "2019",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/508965"
+  },
+  {
+    "nome": "Super Mario Galaxy: O Filme",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3WeTp42eJSRuE4UZfyPCOJW4c.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+    "sinopse": "Depois de salvar o Reino dos Cogumelos, Mario e seus amigos se encontram em uma missão intergaláctica para deter um novo vilão ameaçador.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1226863"
+  },
+  {
+    "nome": "O Grande Truque",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4AUW2bGbQjWACUREckGJWXmyF0d.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+    "sinopse": "No século 19, em Londres, dois amigos ilusionistas e mágicos, Alfred Borden e Rupert Angier, acabam construindo uma rivalidade, uma batalha por supremacia, que se estende ao longo dos anos e que se transforma em obsessão, cujos resultados serão inevitavelmente trágicos.",
+    "ano": "2006",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1124"
+  },
+  {
+    "nome": "Fjord",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOepLD7bAYmO9o4ZOmZK0Qkka1U.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+    "sinopse": "Uma família romeno-norueguesa se muda para uma pequena cidade e vê a educação de seus filhos ser questionada quando contusões são encontradas no corpo da filha mais velha.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1401459"
+  },
+  {
+    "nome": "Harry Potter e o Cálice de Fogo",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oWB3hjzyECRBAjgWkmZinxl9qA.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
+    "sinopse": "Em seu 4º ano na Escola de Magia e Bruxaria de Hogwards, Harry Potter é misteriosamente selecionado para participar do Torneio Tribruxo, uma competição internacional em que precisará enfrentar alunos mais velhos e experientes de Hogwards e também de outras escolas de magia. Além disso a aparição da marca negra de Voldemort ao término da Copa Mundial de Quadribol põe a comunidade de bruxos em pânico, já que sinaliza que o temido bruxo está prestes a retornar.",
+    "ano": "2005",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/674"
+  },
+  {
+    "nome": "O Grande Hotel Budapeste",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yabOguSrb8ffUXCkI6t8Rw7xtSh.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+    "sinopse": "No período entre as duas guerras mundiais, o famoso gerente de um hotel europeu conhece um jovem empregado e os dois tornam-se melhores amigos. Entre as aventuras vividas pelos dois, constam o roubo de um famoso quadro do Renascimento, a batalha pela grande fortuna de uma família e as transformações históricas durante a primeira metade do século XX.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/120467"
+  },
+  {
+    "nome": "Verity",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fy7q7xcyUjHXiKRuYblhcUTgBn0.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+    "sinopse": "A escritora Lowen Ashleigh está à beira da falência quando aceita a oportunidade de sua vida: completar os livros restantes de uma série de sucesso que Verity Crawford, autora de thrillers best-sellers, não consegue terminar após um acidente misterioso. Ao chegar à luxuosa propriedade dos Crawford, Ashleigh percebe gradualmente que as coisas não são exatamente o que parecem.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1283515"
+  },
+  {
+    "nome": "Superman",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1ZLhjqbNgd0jzczAQtqMbwuMJKB.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+    "sinopse": "Superman, um jovem repórter de Metrópolis, embarca em uma jornada para reconciliar sua herança kryptoniana com sua criação humana como Clark Kent.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1061474"
+  },
+  {
+    "nome": "À Espera de um Milagre",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/etnQFCNnTbXAi1wWB6WCWWzetjL.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+    "sinopse": "Milagres acontecem em lugares inesperados, mesmo no bloco de celas para o corredor da morte na Penitenciária Cold Mountain. Lá, John Coffey, um gentil e gigante prisioneiro com poderes sobrenaturais, traz um senso de espírito e humanidade aos seus guardas e colegas de cela.",
+    "ano": "1999",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/497"
+  },
+  {
+    "nome": "O Iluminado",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/47BdQqDWnj3VIzpH9bd2agho2PN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+    "sinopse": "Durante o inverno, um homem é contratado para ficar como vigia em um hotel no Colorado e vai para lá com a esposa e seu filho. Porém, o contínuo isolamento começa a lhe causar problemas mentais sérios e ele vai se tornado cada vez mais agressivo e perigoso, ao mesmo tempo que seu filho passa a ter visões de acontecimentos ocorridos no passado, que também foram causados pelo isolamento excessivo.",
+    "ano": "1980",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/694"
+  },
+  {
+    "nome": "2001: Uma Odisséia no Espaço",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pVCmLuATJ0lQs4Vx1zUJUN0if2A.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+    "sinopse": "Desde a “Aurora do Homem” (a pré-história), um misterioso monólito negro parece emitir sinais de outra civilização, assim interferindo no nosso planeta. Quatro milhões de anos depois, no século XXI, uma equipe de astronautas liderados pelo experiente David Bowman e Frank Poole é enviada ao planeta Júpiter para investigar o enigmático monólito na nave Discovery, totalmente controlada pelo computador HAL-9000. Entretanto, no meio da viagem, HAL-9000 entra em pane e tenta assumir o controle da nave, eliminando um a um os tripulantes.",
+    "ano": "1968",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/62"
+  },
+  {
+    "nome": "La La Land: Cantando Estações",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvMietG6xuobpSSdmVnKuTjv4bL.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+    "sinopse": "O pianista Sebastian conhece a atriz Mia, e os dois se apaixonam perdidamente. Em busca de oportunidades para suas carreiras na competitiva Los Angeles, os jovens tentam fazer o relacionamento amoroso dar certo, enquanto perseguem fama e sucesso.",
+    "ano": "2016",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/313369"
+  },
+  {
+    "nome": "Noite Ainda Mais Infeliz",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+    "sinopse": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1078446"
+  },
+  {
+    "nome": "Missão: Impossível - O Acerto Final",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yKQjrwgEkPOGel3JKT2neJzu0jh.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "sinopse": "Depois de escapar de um acidente de trem calamitoso, Ethan percebe que a Entidade está escondida a bordo de um antigo submarino russo, mas um inimigo do seu passado chamado Gabriel também está no encalço.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/575265"
+  },
+  {
+    "nome": "Fúria Incansável",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+    "sinopse": "Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosamente. Movidos por uma fúria vingativa, a dupla improvável enfrenta os sequestradores impiedosamente neste explosivo confronto de artes marciais.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1280738"
+  },
+  {
+    "nome": "Supergirl",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pgKFmJ4mvohpI6LUdRj6uIn6wQR.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
+    "sinopse": "Quando um adversário implacável atinge alguém muito próximo dela, Kara Zor-El relutantemente une forças com uma companheira improvável em uma épica jornada interestelar de vingança e justiça.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1081003"
+  },
+  {
+    "nome": "Minha Culpa",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a59iGvF609yAZ5tfZUoQ3XipeQH.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/oz4U9eA6ilYf1tyiVuGmkftdLac.jpg",
+    "sinopse": "Noah é obrigada a mudar de cidade, deixando seus amigos e namorado para trás, após sua mãe se casar com um novo marido rico. Lá ela conhece Nick, seu novo meio-irmão, e os dois se apaixonam loucamente, vivendo um grande romance proibido.",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1010581"
+  },
+  {
+    "nome": "Robô Selvagem",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gAHNIZKG8fmK7njOTpMmLKJXiag.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+    "sinopse": "Um robô – unidade ROZZUM 7134, abreviadamente “Roz” – naufraga em uma ilha desabitada e deve aprender a se adaptar ao ambiente hostil, gradualmente construindo relacionamentos com os animais da ilha e se tornando o pai adotivo de um filhote de ganso órfão.",
+    "ano": "2024",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1184918"
+  },
+  {
+    "nome": "A Empregada",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qaqAdyuk8Fcgfsj19Cj3OpJ8hN.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
+    "sinopse": "Millie é uma mulher passando por dificuldades que se sente aliviada com a chance de um novo começo como empregada doméstica de Nina e Andrew, um casal rico. Logo, ela descobre que os segredos da família são muito mais perigosos do que os seus.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1368166"
+  },
+  {
+    "nome": "O Hobbit: A Batalha dos Cinco Exércitos",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wRKwrfQ7p0ttrb09G3mcOSyN1pk.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+    "sinopse": "O dragão Smaug lança sua fúria ardente contra a Cidade do Lago que fica próxima da montanha de Erebor. Bard consegue derrotá-lo, mas, rapidamente, sem a ameaça do dragão, inicia-se uma batalha pelo controle de Erebor e sua riqueza. Os anões, liderados por Thorin, adentram a montanha e estão dispostos a impedir a entrada de elfos, anões e orcs. Bilbo Bolseiro e Gandalf tentam impedir a guerra.",
+    "ano": "2014",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/122917"
+  },
+  {
+    "nome": "Pantera Negra: Wakanda para Sempre",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cryEN3sWlgB2wTzcUNVtDGI8bkM.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/83H0C66AcvkwpG2738VCTHMY9uv.jpg",
+    "sinopse": "A rainha Ramonda, Shuri, M'Baku, Okoye e as poderosas Dora Milaje lutam para proteger sua nação após a morte do rei T'Challa. Com a ajuda da Cão de Guerra Nakia e de Everett Ross, eles tentam encontrar um novo caminho para Wakanda.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/505642"
+  },
+  {
+    "nome": "WALL·E",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qNiwJPVCO4cgiM8LVtxwPV2HxHS.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+    "sinopse": "No ano 2800, num planeta Terra devastado e sem vida, depois de centenas de anos solitários a fazer aquilo para que foi construído - limpar o planeta de lixo - o pequeno robô WALL-E descobre uma nova missão na sua vida quando conhece uma moderna e brilhante robô exploradora chamada EVE. Os dois vão viajar pela galáxia e viver uma aventura emocionante e inesquecível.",
+    "ano": "2008",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/10681"
+  },
+  {
+    "nome": "O Show de Truman: O Show da Vida",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mEoGWyJCZTSoYyjFD3gFd6hzU4.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+    "sinopse": "Truman Burbank é um pacato vendedor de seguros que leva um vida simples com sua esposa Meryl Burbank. Porém algumas coisas ao seu redor fazem com que ele passe a estranhar sua cidade, seus supostos amigos e até sua mulher. Após conhecer a misteriosa Lauren, ele fica intrigado e acaba descobrindo que toda sua vida foi monitorada por câmeras e transmitida em rede nacional.",
+    "ano": "1998",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/37165"
+  },
+  {
+    "nome": "Homem-Formiga e a Vespa: Quantumania",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
+    "sinopse": "Scott Lang e Hope van Dyne em suas jornadas como super-heróis. Scott e sua família são puxados para o Reino Quântico, onde eles precisarão enfrentar um novo e terrível vilão: Kang, o Conquistador e M.O.D.O.K..",
+    "ano": "2023",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/640146"
+  },
+  {
+    "nome": "Thor: Amor e Trovão",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wSE3IdCWSrsAXkNC9XwnxgJJqIq.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg",
+    "sinopse": "Thor parte em uma jornada de autodescoberta, diferente de tudo que ele já enfrentou. Mas seus esforços são interrompidos por um assassino galáctico conhecido como Gorr, o Carniceiro dos Deuses, que busca a extinção dos deuses. Para combater esta ameaça, Thor pede a ajuda da Rei Valquíria, Korg e da ex-namorada Jane Foster, que, para a surpresa de Thor, inexplicavelmente empunha seu mágico martelo, Mjolnir, como a Poderosa Thor. Juntos, eles embarcam em uma angustiante aventura cósmica para descobrir o mistério da vingança do Carniceiro dos Deuses e detê-lo antes que seja tarde demais.",
+    "ano": "2022",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/616037"
+  },
+  {
+    "nome": "Star Wars: O Mandaloriano e Grogu",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dNwaS0tnwgQRaQFPY5MbGxdmYXr.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+    "sinopse": "O maligno Império caiu e os senhores da guerra Imperiais ainda estão espalhados pela galáxia. Enquanto a jovem Nova República luta para proteger tudo pelo que a Rebelião batalhou, ela conta com a ajuda do lendário caçador de recompensas Mandaloriano Din Djarin e seu jovem aprendiz Grogu.",
+    "ano": "2026",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1228710"
+  },
+  {
+    "nome": "Jogos Vorazes: Em Chamas",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/m1lky5ftnhLRpkoYWKssH8qvlRU.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+    "sinopse": "Após saírem vencedores da última edição dos Jogos Vorazes, as atitudes desafiadoras de Katniss e Peeta acabam inspirando uma rebelião contra a opressiva Capital. No entanto, os dois são obrigados a participarem de uma edição especial do torneio, o Massacre Quaternário, que acontece apenas a cada 25 anos, e reúne vencedores das edições anteriores.",
+    "ano": "2013",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/101299"
+  },
+  {
+    "nome": "Viúva Negra",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lrJ9QI2HMbO8N2S2r2v7fjtou5c.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+    "sinopse": "Natasha Romanoff, também conhecida como Viúva Negra, confronta o lado mais sombrio de sua história quando surge uma perigosa conspiração ligada ao seu passado. Perseguida por uma força implacável disposta a tudo para destruí-la, Natasha precisa agora lidar com seu passado como espiã e com as relações que deixou para trás muito antes de se tornar uma Vingadora.",
+    "ano": "2021",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/497698"
+  },
+  {
+    "nome": "A Lista de Schindler",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfJAj9OGsiSsbFxouRkGKqibHxf.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+    "sinopse": "O alemão Oskar Schindler viu na mão de obra judia uma solução barata e viável para lucrar com negócios durante a guerra. Com sua forte influência dentro do partido nazista, foi fácil conseguir as autorizações e abrir uma fábrica. O que poderia parecer uma atitude de um homem não muito bondoso, transformou-se em um dos maiores casos de amor à vida da História, pois este alemão abdicou de toda sua fortuna para salvar a vida de mais de mil judeus em plena luta contra o extermínio alemão.",
+    "ano": "1993",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/424"
+  },
+  {
+    "nome": "O Rei Leão",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8aIvm8OaJISOpVTt7rMIh7X35G5.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+    "sinopse": "Mufasa, o Rei Leão, e a rainha Sarabi apresentam ao reino o herdeiro do trono, Simba. O recém-nascido recebe a bênção do sábio babuíno Rafiki, mas ao crescer é envolvido nas artimanhas de seu tio Scar, o invejoso e maquiavélico irmão de Mufasa, que planeja livrar-se do sobrinho e herdar o trono.",
+    "ano": "1994",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/8587"
+  },
+  {
+    "nome": "Divertida Mente 2",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lHKNS35r4RTa9GO72vdadMLxoiV.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+    "sinopse": "\"Divertida Mente 2\", da Disney e da Pixar, retorna à mente da adolescente Riley, e o faz no momento em que a sala de comando está passando por uma demolição repentina para dar lugar a algo totalmente inesperado: novas emoções! Alegria, Tristeza, Raiva, Medo e Nojinho não sabem bem como reagir quando Ansiedade aparece, e tudo indica que ela não está sozinha.",
+    "ano": "2024",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1022789"
+  },
+  {
+    "nome": "Monstros S.A.",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5p6cdAeUevsLOX0oI1T4JIul4QO.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+    "sinopse": "O astro do susto, Sulley, e seu falante assistente, Mike, trabalham na Monstros S.A., a maior fábrica de processamento de gritos da cidade de Monstrópolis. A principal fonte de energia do mundo dos monstros provém da coleta dos gritos das crianças humanas. Os monstros acreditam que as crianças são tóxicas, e entram em pânico quando uma menininha invade seu mundo. Sulley e Mike fazem de tudo para levar a garota de volta para casa, mas enfrentam desafios monstruosos e algumas situações hilárias em suas atrapalhadas aventuras.",
+    "ano": "2001",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/585"
+  },
+  {
+    "nome": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
+    "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/41XdjOXGQoH0HTDNqEfwKGvGgwm.jpg",
+    "fundo": "https://image.tmdb.org/t/p/w533_and_h300_bestv2/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "sinopse": "Enquanto os membros dos caçadores e os Hashira participavam de um rigoroso programa de fortalecimento coletivo, conhecido como Treinamento dos Hashira, em preparação para a batalha final contra os demônios, Muzan Kibutsuji aparece na Mansão Ubuyashiki. Com a vida do líder da organização em risco, Tanjiro e os Hashira correm até o quartel-general, mas acabam sendo lançados, pelas mãos de Muzan, em uma queda profunda rumo a um espaço misterioso para um confronto final, o Castelo Infinito.",
+    "ano": "2025",
+    "categoria": "filme",
+    "iframe": "https://warezcdn.click/filme/1311031"
+  },
 {
   "nome": "Stranger Things",
   "foto": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
